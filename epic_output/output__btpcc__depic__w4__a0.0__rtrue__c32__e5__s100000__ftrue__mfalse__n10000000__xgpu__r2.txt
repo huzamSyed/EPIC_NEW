@@ -1,0 +1,382 @@
+[2025-10-22 11:01:39.809017] [I] [thread 1225140] Configuring GPU...
+[2025-10-22 11:01:39.809027] [I] [thread 1225140] GPU configuration succeeded.
+[2025-10-22 11:01:39.809170] [T] [thread 1225140] Allocating 117.49MB bytes for GPU txn array
+[2025-10-22 11:01:39.963646] [T] [thread 1225140] Allocating 390.63KB bytes for GPU txn array
+[2025-10-22 11:01:39.963749] [T] [thread 1225140] Allocating 133.90MB bytes for GPU txn array
+[2025-10-22 11:01:39.963864] [T] [thread 1225140] Allocating 390.63KB bytes for GPU txn array
+[2025-10-22 11:01:39.963875] [I] [thread 1225140] initializing CpuAuxRangeIndex
+[2025-10-22 11:01:39.963879] [I] [thread 1225140] getting thread id 1225140
+[2025-10-22 11:01:39.993120] [I] [thread 1225140] Num slots per district: 15500
+[2025-10-22 11:01:39.993139] [I] [thread 1225140] CPU Aux index order_num_items memory size: 2.37MB
+[2025-10-22 11:01:39.993141] [I] [thread 1225140] CPU Aux index order_customers memory size: 2.37MB
+[2025-10-22 11:01:39.993143] [I] [thread 1225140] CPU Aux index order_items memory size: 35.48MB
+[2025-10-22 11:01:40.060044] [T] [thread 1225140] Allocating 19.00KB bytes for temp storage
+[2025-10-22 11:01:40.060057] [I] [thread 1225140] Finished constructing TpccGpuIndex
+[2025-10-22 11:01:40.060079] [I] [thread 1225140] GPU memory usage: 29.13GB / 47.41GB
+[2025-10-22 11:01:40.060084] [T] [thread 1225140] Allocating 19.45MB bytes for 100000 txns on GPU
+[2025-10-22 11:01:40.060109] [T] [thread 1225140] Allocating 19.45MB bytes for GPU txn array
+[2025-10-22 11:01:40.060219] [T] [thread 1225140] Allocating 390.63KB bytes for GPU txn array
+[2025-10-22 11:01:40.060239] [T] [thread 1225140] Created a new stream for GPU copy with type P11CUstream_st
+[2025-10-22 11:01:40.060269] [T] [thread 1225140] Created a new stream for GPU copy with type P11CUstream_st
+[2025-10-22 11:01:40.060275] [T] [thread 1225140] Created a new stream for GPU copy with type P11CUstream_st
+[2025-10-22 11:01:40.060278] [T] [thread 1225140] Created a new stream for GPU copy with type P11CUstream_st
+[2025-10-22 11:01:40.060293] [I] [thread 1225140] Initializing GPU table warehouse
+[2025-10-22 11:01:40.060297] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.060306] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.060317] [T] [thread 1225140] Allocating 1.53MB bytes for submitted ops
+[2025-10-22 11:01:40.060427] [T] [thread 1225140] Allocating 1.53MB bytes for sorted ops
+[2025-10-22 11:01:40.060514] [T] [thread 1225140] Allocating 781.25KB bytes for write ops before
+[2025-10-22 11:01:40.060593] [T] [thread 1225140] Allocating 781.25KB bytes for write ops after
+[2025-10-22 11:01:40.060603] [T] [thread 1225140] Allocating 195.38KB bytes for rw ops type
+[2025-10-22 11:01:40.060615] [T] [thread 1225140] Allocating 781.25KB bytes for temp write ops before
+[2025-10-22 11:01:40.060696] [T] [thread 1225140] Allocating 781.25KB bytes for rw locations
+[2025-10-22 11:01:40.060716] [T] [thread 1225140] Allocating 781.25KB bytes for copy dep locations
+[2025-10-22 11:01:40.060804] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.060814] [T] [thread 1225140] Allocating 6.10MB bytes for scratch array
+[2025-10-22 11:01:40.060895] [I] [thread 1225140] Total allocated size for warehouse: 14.69MB
+[2025-10-22 11:01:40.060902] [I] [thread 1225140] Initializing GPU table district
+[2025-10-22 11:01:40.060905] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.060914] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.060924] [T] [thread 1225140] Allocating 1.53MB bytes for submitted ops
+[2025-10-22 11:01:40.061007] [T] [thread 1225140] Allocating 1.53MB bytes for sorted ops
+[2025-10-22 11:01:40.061090] [T] [thread 1225140] Allocating 781.25KB bytes for write ops before
+[2025-10-22 11:01:40.061170] [T] [thread 1225140] Allocating 781.25KB bytes for write ops after
+[2025-10-22 11:01:40.061180] [T] [thread 1225140] Allocating 195.38KB bytes for rw ops type
+[2025-10-22 11:01:40.061189] [T] [thread 1225140] Allocating 781.25KB bytes for temp write ops before
+[2025-10-22 11:01:40.061273] [T] [thread 1225140] Allocating 781.25KB bytes for rw locations
+[2025-10-22 11:01:40.061283] [T] [thread 1225140] Allocating 781.25KB bytes for copy dep locations
+[2025-10-22 11:01:40.061378] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.061389] [T] [thread 1225140] Allocating 6.10MB bytes for scratch array
+[2025-10-22 11:01:40.061471] [I] [thread 1225140] Total allocated size for district: 14.69MB
+[2025-10-22 11:01:40.061478] [I] [thread 1225140] Initializing GPU table customer
+[2025-10-22 11:01:40.061480] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.061489] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.061498] [T] [thread 1225140] Allocating 15.26MB bytes for submitted ops
+[2025-10-22 11:01:40.061577] [T] [thread 1225140] Allocating 15.26MB bytes for sorted ops
+[2025-10-22 11:01:40.061660] [T] [thread 1225140] Allocating 7.63MB bytes for write ops before
+[2025-10-22 11:01:40.061760] [T] [thread 1225140] Allocating 7.63MB bytes for write ops after
+[2025-10-22 11:01:40.061865] [T] [thread 1225140] Allocating 1.91MB bytes for rw ops type
+[2025-10-22 11:01:40.061949] [T] [thread 1225140] Allocating 7.63MB bytes for temp write ops before
+[2025-10-22 11:01:40.062036] [T] [thread 1225140] Allocating 7.63MB bytes for rw locations
+[2025-10-22 11:01:40.062117] [T] [thread 1225140] Allocating 7.63MB bytes for copy dep locations
+[2025-10-22 11:01:40.062214] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.062297] [T] [thread 1225140] Allocating 61.04MB bytes for scratch array
+[2025-10-22 11:01:40.062414] [I] [thread 1225140] Total allocated size for customer: 133.13MB
+[2025-10-22 11:01:40.062422] [I] [thread 1225140] Initializing GPU table history
+[2025-10-22 11:01:40.062424] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.062434] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.062445] [T] [thread 1225140] Allocating 781.25KB bytes for submitted ops
+[2025-10-22 11:01:40.062453] [T] [thread 1225140] Allocating 781.25KB bytes for sorted ops
+[2025-10-22 11:01:40.062555] [T] [thread 1225140] Allocating 390.62KB bytes for write ops before
+[2025-10-22 11:01:40.062565] [T] [thread 1225140] Allocating 390.62KB bytes for write ops after
+[2025-10-22 11:01:40.062575] [T] [thread 1225140] Allocating 97.75KB bytes for rw ops type
+[2025-10-22 11:01:40.062597] [T] [thread 1225140] Allocating 390.62KB bytes for temp write ops before
+[2025-10-22 11:01:40.062606] [T] [thread 1225140] Allocating 390.62KB bytes for rw locations
+[2025-10-22 11:01:40.062613] [T] [thread 1225140] Allocating 390.62KB bytes for copy dep locations
+[2025-10-22 11:01:40.062622] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.062629] [T] [thread 1225140] Allocating 3.05MB bytes for scratch array
+[2025-10-22 11:01:40.062719] [I] [thread 1225140] Total allocated size for history: 8.11MB
+[2025-10-22 11:01:40.062727] [I] [thread 1225140] Initializing GPU table new_order
+[2025-10-22 11:01:40.062729] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.062813] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.062825] [T] [thread 1225140] Allocating 7.63MB bytes for submitted ops
+[2025-10-22 11:01:40.062905] [T] [thread 1225140] Allocating 7.63MB bytes for sorted ops
+[2025-10-22 11:01:40.062982] [T] [thread 1225140] Allocating 3.81MB bytes for write ops before
+[2025-10-22 11:01:40.063066] [T] [thread 1225140] Allocating 3.81MB bytes for write ops after
+[2025-10-22 11:01:40.063147] [T] [thread 1225140] Allocating 976.62KB bytes for rw ops type
+[2025-10-22 11:01:40.063157] [T] [thread 1225140] Allocating 3.81MB bytes for temp write ops before
+[2025-10-22 11:01:40.063243] [T] [thread 1225140] Allocating 3.81MB bytes for rw locations
+[2025-10-22 11:01:40.063330] [T] [thread 1225140] Allocating 3.81MB bytes for copy dep locations
+[2025-10-22 11:01:40.063429] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.063511] [T] [thread 1225140] Allocating 30.52MB bytes for scratch array
+[2025-10-22 11:01:40.063611] [I] [thread 1225140] Total allocated size for new_order: 67.33MB
+[2025-10-22 11:01:40.063618] [I] [thread 1225140] Initializing GPU table order
+[2025-10-22 11:01:40.063621] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.063631] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.063640] [T] [thread 1225140] Allocating 15.26MB bytes for submitted ops
+[2025-10-22 11:01:40.063729] [T] [thread 1225140] Allocating 15.26MB bytes for sorted ops
+[2025-10-22 11:01:40.063826] [T] [thread 1225140] Allocating 7.63MB bytes for write ops before
+[2025-10-22 11:01:40.063906] [T] [thread 1225140] Allocating 7.63MB bytes for write ops after
+[2025-10-22 11:01:40.063989] [T] [thread 1225140] Allocating 1.91MB bytes for rw ops type
+[2025-10-22 11:01:40.064069] [T] [thread 1225140] Allocating 7.63MB bytes for temp write ops before
+[2025-10-22 11:01:40.064152] [T] [thread 1225140] Allocating 7.63MB bytes for rw locations
+[2025-10-22 11:01:40.064245] [T] [thread 1225140] Allocating 7.63MB bytes for copy dep locations
+[2025-10-22 11:01:40.064328] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.064406] [T] [thread 1225140] Allocating 61.04MB bytes for scratch array
+[2025-10-22 11:01:40.064502] [I] [thread 1225140] Total allocated size for order: 133.13MB
+[2025-10-22 11:01:40.064597] [I] [thread 1225140] Initializing GPU table order_line
+[2025-10-22 11:01:40.064602] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.064614] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.064625] [T] [thread 1225140] Allocating 22.89MB bytes for submitted ops
+[2025-10-22 11:01:40.064731] [T] [thread 1225140] Allocating 22.89MB bytes for sorted ops
+[2025-10-22 11:01:40.064827] [T] [thread 1225140] Allocating 11.44MB bytes for write ops before
+[2025-10-22 11:01:40.064909] [T] [thread 1225140] Allocating 11.44MB bytes for write ops after
+[2025-10-22 11:01:40.064999] [T] [thread 1225140] Allocating 2.86MB bytes for rw ops type
+[2025-10-22 11:01:40.065082] [T] [thread 1225140] Allocating 11.44MB bytes for temp write ops before
+[2025-10-22 11:01:40.065160] [T] [thread 1225140] Allocating 11.44MB bytes for rw locations
+[2025-10-22 11:01:40.065253] [T] [thread 1225140] Allocating 11.44MB bytes for copy dep locations
+[2025-10-22 11:01:40.065332] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.065344] [T] [thread 1225140] Allocating 91.55MB bytes for scratch array
+[2025-10-22 11:01:40.065440] [I] [thread 1225140] Total allocated size for order_line: 198.94MB
+[2025-10-22 11:01:40.065449] [I] [thread 1225140] Initializing GPU table item
+[2025-10-22 11:01:40.065451] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.065555] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.065568] [T] [thread 1225140] Allocating 11.44MB bytes for submitted ops
+[2025-10-22 11:01:40.065672] [T] [thread 1225140] Allocating 11.44MB bytes for sorted ops
+[2025-10-22 11:01:40.065764] [T] [thread 1225140] Allocating 5.72MB bytes for write ops before
+[2025-10-22 11:01:40.065852] [T] [thread 1225140] Allocating 5.72MB bytes for write ops after
+[2025-10-22 11:01:40.065935] [T] [thread 1225140] Allocating 1.43MB bytes for rw ops type
+[2025-10-22 11:01:40.066018] [T] [thread 1225140] Allocating 5.72MB bytes for temp write ops before
+[2025-10-22 11:01:40.066095] [T] [thread 1225140] Allocating 5.72MB bytes for rw locations
+[2025-10-22 11:01:40.066175] [T] [thread 1225140] Allocating 5.72MB bytes for copy dep locations
+[2025-10-22 11:01:40.066269] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.066281] [T] [thread 1225140] Allocating 45.78MB bytes for scratch array
+[2025-10-22 11:01:40.066412] [I] [thread 1225140] Total allocated size for item: 100.23MB
+[2025-10-22 11:01:40.066421] [I] [thread 1225140] Initializing GPU table stock
+[2025-10-22 11:01:40.066423] [T] [thread 1225140] Allocating 390.75KB bytes for num ops
+[2025-10-22 11:01:40.066443] [T] [thread 1225140] Allocating 390.75KB bytes for op offsets
+[2025-10-22 11:01:40.066454] [T] [thread 1225140] Allocating 22.89MB bytes for submitted ops
+[2025-10-22 11:01:40.066537] [T] [thread 1225140] Allocating 22.89MB bytes for sorted ops
+[2025-10-22 11:01:40.066642] [T] [thread 1225140] Allocating 11.44MB bytes for write ops before
+[2025-10-22 11:01:40.066734] [T] [thread 1225140] Allocating 11.44MB bytes for write ops after
+[2025-10-22 11:01:40.066832] [T] [thread 1225140] Allocating 2.86MB bytes for rw ops type
+[2025-10-22 11:01:40.066911] [T] [thread 1225140] Allocating 11.44MB bytes for temp write ops before
+[2025-10-22 11:01:40.066992] [T] [thread 1225140] Allocating 11.44MB bytes for rw locations
+[2025-10-22 11:01:40.067084] [T] [thread 1225140] Allocating 11.44MB bytes for copy dep locations
+[2025-10-22 11:01:40.067174] [T] [thread 1225140] Allocating 781.38KB bytes for txn base pointer
+[2025-10-22 11:01:40.067254] [T] [thread 1225140] Allocating 91.55MB bytes for scratch array
+[2025-10-22 11:01:40.067352] [I] [thread 1225140] Total allocated size for stock: 198.94MB
+[2025-10-22 11:01:40.067382] [I] [thread 1225140] GPU memory usage: 30.03GB / 47.41GB
+[2025-10-22 11:01:40.067417] [I] [thread 1225140] Allocating records and versions
+[2025-10-22 11:01:40.067422] [I] [thread 1225140] Warehouse record: 2.00KB, version: 12.21MB
+[2025-10-22 11:01:40.067532] [I] [thread 1225140] District record: 20.00KB, version: 12.21MB
+[2025-10-22 11:01:40.067627] [I] [thread 1225140] Customer record: 29.30MB, version: 12.21MB
+[2025-10-22 11:01:40.067824] [I] [thread 1225140] NewOrder record: 82.03MB, version: 12.21MB
+[2025-10-22 11:01:40.067997] [I] [thread 1225140] Order record: 102.54MB, version: 12.21MB
+[2025-10-22 11:01:40.068199] [I] [thread 1225140] OrderLine record: 1.29GB, version: 183.11MB
+[2025-10-22 11:01:40.068469] [I] [thread 1225140] Item record: 48.83MB, version: 183.11MB
+[2025-10-22 11:01:40.068654] [I] [thread 1225140] Stock record: 97.66MB, version: 183.11MB
+[2025-10-22 11:01:40.068888] [I] [thread 1225140] GPU memory usage: 32.28GB / 47.41GB
+[2025-10-22 11:01:40.068897] [I] [thread 1225140] Loading initial data
+[2025-10-22 11:01:40.068898] [T] [thread 1225140] Loading warehouse table
+[2025-10-22 11:01:40.071246] [T] [thread 1225140] Loading district table
+[2025-10-22 11:01:40.071293] [T] [thread 1225140] Loading customer table
+[2025-10-22 11:01:40.075701] [T] [thread 1225140] Loading item table
+[2025-10-22 11:01:40.078890] [T] [thread 1225140] Loading stock table
+[2025-10-22 11:01:40.093386] [T] [thread 1225140] Loading order table
+[2025-10-22 11:01:40.177543] [I] [thread 1225140] Finished loading initial data
+[2025-10-22 11:01:40.177602] [I] [thread 1225140] GPU memory usage: 32.28GB / 47.41GB
+[2025-10-22 11:01:40.182291] [I] [thread 1225140] Loading gpu aux index
+[2025-10-22 11:01:40.302699] [I] [thread 1225140] Gpu aux index loaded in 120393us
+[2025-10-22 11:01:40.302711] [I] [thread 1225140] Validating gpu aux btree
+[2025-10-22 11:01:40.303198] [I] [thread 1225140] Validation passed: gpu aux btree
+[2025-10-22 11:01:40.303233] [I] [thread 1225140] Generating epoch 0
+[2025-10-22 11:01:40.438876] [I] [thread 1225140] Generating epoch 1
+[2025-10-22 11:01:40.575666] [I] [thread 1225140] Generating epoch 2
+[2025-10-22 11:01:40.711415] [I] [thread 1225140] Generating epoch 3
+[2025-10-22 11:01:40.847320] [I] [thread 1225140] Generating epoch 4
+[2025-10-22 11:01:40.982667] [I] [thread 1225140] Running epoch 1
+[2025-10-22 11:01:40.982677] [I] [thread 1225140] Epoch 1 cpu aux index time: 0 us
+ transferred these my 20400000 
+ transferred these my 400000 
+ transferrred this many 20400000 bytes 
+[2025-10-22 11:01:40.983508] [I] [thread 1225140] Transferred 20400000 bytes from GPU to CPU
+[2025-10-22 11:01:40.986675] [I] [thread 1225140] Epoch 1 index_transfer time: 3993 us
+[2025-10-22 11:01:40.987131] [I] [thread 1225140] Epoch 1 gpu aux index time: 449 us
+[2025-10-22 11:01:40.987159] [I] [thread 1225140] Epoch 1 gpu aux index part2 time: 23 us
+[2025-10-22 11:01:40.987416] [T] [thread 1225140] Number of orders inserts: 100000
+[2025-10-22 11:01:40.987419] [T] [thread 1225140] Number of new orders inserts: 100000
+[2025-10-22 11:01:40.987420] [T] [thread 1225140] Number of order lines inserts: 1001299
+[2025-10-22 11:01:40.987982] [T] [thread 1225140] Order free rows used: 100000
+[2025-10-22 11:01:40.987987] [T] [thread 1225140] New order free rows used: 100000
+[2025-10-22 11:01:40.987987] [T] [thread 1225140] Order line free rows used: 1001299
+[2025-10-22 11:01:40.989520] [I] [thread 1225140] Finished indexing transactions
+[2025-10-22 11:01:40.989525] [I] [thread 1225140] Epoch 1 indexing time: 2363 us
+[2025-10-22 11:01:40.989526] [I] [thread 1225140] Epoch 1 init_transfer time: 0 us
+[2025-10-22 11:01:40.990543] [I] [thread 1225140] num txns: 100000
+[2025-10-22 11:01:40.990546] [I] [thread 1225140] warehouse num ops: 100000
+[2025-10-22 11:01:40.990547] [I] [thread 1225140] district num ops: 200000
+[2025-10-22 11:01:40.990548] [I] [thread 1225140] customer num ops: 100000
+[2025-10-22 11:01:40.990549] [I] [thread 1225140] history num ops: 0
+[2025-10-22 11:01:40.990550] [I] [thread 1225140] order num ops: 100000
+[2025-10-22 11:01:40.990551] [I] [thread 1225140] new order num ops: 100000
+[2025-10-22 11:01:40.990552] [I] [thread 1225140] order line num ops: 1001299
+[2025-10-22 11:01:40.990552] [I] [thread 1225140] item num ops: 1001299
+[2025-10-22 11:01:40.990553] [I] [thread 1225140] stock num ops: 2002598
+[2025-10-22 11:01:40.990554] [I] [thread 1225140] Epoch 1 submission time: 1026 us
+[2025-10-22 11:01:40.990557] [I] [thread 1225140] Initializing execution plan for GPU table warehouse
+[2025-10-22 11:01:40.990620] [I] [thread 1225140] Initializing execution plan for GPU table district
+[2025-10-22 11:01:40.990667] [I] [thread 1225140] Initializing execution plan for GPU table customer
+[2025-10-22 11:01:40.990720] [I] [thread 1225140] Initializing execution plan for GPU table history
+[2025-10-22 11:01:40.990723] [I] [thread 1225140] Initializing execution plan for GPU table new_order
+[2025-10-22 11:01:40.990770] [I] [thread 1225140] Initializing execution plan for GPU table order
+[2025-10-22 11:01:40.990818] [I] [thread 1225140] Initializing execution plan for GPU table order_line
+[2025-10-22 11:01:40.990865] [I] [thread 1225140] Initializing execution plan for GPU table item
+[2025-10-22 11:01:40.990914] [I] [thread 1225140] Initializing execution plan for GPU table stock
+[2025-10-22 11:01:40.991894] [I] [thread 1225140] Epoch 1 initialization time: 1337 us
+[2025-10-22 11:01:40.991897] [I] [thread 1225140] Epoch 1 exec_transfer time: 0 us
+[2025-10-22 11:01:40.997765] [I] [thread 1225140] Epoch 1 execution time: 5865 us
+[2025-10-22 11:01:40.997768] [I] [thread 1225140] Running epoch 2
+[2025-10-22 11:01:40.997769] [I] [thread 1225140] Epoch 2 cpu aux index time: 0 us
+ transferred these my 20400000 
+ transferred these my 400000 
+ transferrred this many 20400000 bytes 
+[2025-10-22 11:01:40.998570] [I] [thread 1225140] Transferred 20400000 bytes from GPU to CPU
+[2025-10-22 11:01:40.998622] [I] [thread 1225140] Epoch 2 index_transfer time: 850 us
+[2025-10-22 11:01:40.999073] [I] [thread 1225140] Epoch 2 gpu aux index time: 447 us
+[2025-10-22 11:01:40.999099] [I] [thread 1225140] Epoch 2 gpu aux index part2 time: 22 us
+[2025-10-22 11:01:40.999348] [T] [thread 1225140] Number of orders inserts: 100000
+[2025-10-22 11:01:40.999352] [T] [thread 1225140] Number of new orders inserts: 100000
+[2025-10-22 11:01:40.999353] [T] [thread 1225140] Number of order lines inserts: 1000920
+[2025-10-22 11:01:40.999907] [T] [thread 1225140] Order free rows used: 200000
+[2025-10-22 11:01:40.999910] [T] [thread 1225140] New order free rows used: 200000
+[2025-10-22 11:01:40.999911] [T] [thread 1225140] Order line free rows used: 2002219
+[2025-10-22 11:01:41.001466] [I] [thread 1225140] Finished indexing transactions
+[2025-10-22 11:01:41.001470] [I] [thread 1225140] Epoch 2 indexing time: 2367 us
+[2025-10-22 11:01:41.001471] [I] [thread 1225140] Epoch 2 init_transfer time: 0 us
+[2025-10-22 11:01:41.002435] [I] [thread 1225140] num txns: 100000
+[2025-10-22 11:01:41.002438] [I] [thread 1225140] warehouse num ops: 100000
+[2025-10-22 11:01:41.002440] [I] [thread 1225140] district num ops: 200000
+[2025-10-22 11:01:41.002441] [I] [thread 1225140] customer num ops: 100000
+[2025-10-22 11:01:41.002442] [I] [thread 1225140] history num ops: 0
+[2025-10-22 11:01:41.002443] [I] [thread 1225140] order num ops: 100000
+[2025-10-22 11:01:41.002444] [I] [thread 1225140] new order num ops: 100000
+[2025-10-22 11:01:41.002445] [I] [thread 1225140] order line num ops: 1000920
+[2025-10-22 11:01:41.002445] [I] [thread 1225140] item num ops: 1000920
+[2025-10-22 11:01:41.002446] [I] [thread 1225140] stock num ops: 2001840
+[2025-10-22 11:01:41.002448] [I] [thread 1225140] Epoch 2 submission time: 974 us
+[2025-10-22 11:01:41.002449] [I] [thread 1225140] Initializing execution plan for GPU table warehouse
+[2025-10-22 11:01:41.002505] [I] [thread 1225140] Initializing execution plan for GPU table district
+[2025-10-22 11:01:41.002551] [I] [thread 1225140] Initializing execution plan for GPU table customer
+[2025-10-22 11:01:41.002597] [I] [thread 1225140] Initializing execution plan for GPU table history
+[2025-10-22 11:01:41.002601] [I] [thread 1225140] Initializing execution plan for GPU table new_order
+[2025-10-22 11:01:41.002648] [I] [thread 1225140] Initializing execution plan for GPU table order
+[2025-10-22 11:01:41.002699] [I] [thread 1225140] Initializing execution plan for GPU table order_line
+[2025-10-22 11:01:41.002752] [I] [thread 1225140] Initializing execution plan for GPU table item
+[2025-10-22 11:01:41.002800] [I] [thread 1225140] Initializing execution plan for GPU table stock
+[2025-10-22 11:01:41.003760] [I] [thread 1225140] Epoch 2 initialization time: 1311 us
+[2025-10-22 11:01:41.003764] [I] [thread 1225140] Epoch 2 exec_transfer time: 0 us
+[2025-10-22 11:01:41.009758] [I] [thread 1225140] Epoch 2 execution time: 5991 us
+[2025-10-22 11:01:41.009762] [I] [thread 1225140] Running epoch 3
+[2025-10-22 11:01:41.009763] [I] [thread 1225140] Epoch 3 cpu aux index time: 0 us
+ transferred these my 20400000 
+ transferred these my 400000 
+ transferrred this many 20400000 bytes 
+[2025-10-22 11:01:41.010559] [I] [thread 1225140] Transferred 20400000 bytes from GPU to CPU
+[2025-10-22 11:01:41.010610] [I] [thread 1225140] Epoch 3 index_transfer time: 845 us
+[2025-10-22 11:01:41.011057] [I] [thread 1225140] Epoch 3 gpu aux index time: 443 us
+[2025-10-22 11:01:41.011083] [I] [thread 1225140] Epoch 3 gpu aux index part2 time: 22 us
+[2025-10-22 11:01:41.011337] [T] [thread 1225140] Number of orders inserts: 100000
+[2025-10-22 11:01:41.011340] [T] [thread 1225140] Number of new orders inserts: 100000
+[2025-10-22 11:01:41.011341] [T] [thread 1225140] Number of order lines inserts: 1000062
+[2025-10-22 11:01:41.011905] [T] [thread 1225140] Order free rows used: 300000
+[2025-10-22 11:01:41.011908] [T] [thread 1225140] New order free rows used: 300000
+[2025-10-22 11:01:41.011910] [T] [thread 1225140] Order line free rows used: 3002281
+[2025-10-22 11:01:41.013488] [I] [thread 1225140] Finished indexing transactions
+[2025-10-22 11:01:41.013493] [I] [thread 1225140] Epoch 3 indexing time: 2405 us
+[2025-10-22 11:01:41.013494] [I] [thread 1225140] Epoch 3 init_transfer time: 0 us
+[2025-10-22 11:01:41.014445] [I] [thread 1225140] num txns: 100000
+[2025-10-22 11:01:41.014448] [I] [thread 1225140] warehouse num ops: 100000
+[2025-10-22 11:01:41.014450] [I] [thread 1225140] district num ops: 200000
+[2025-10-22 11:01:41.014450] [I] [thread 1225140] customer num ops: 100000
+[2025-10-22 11:01:41.014451] [I] [thread 1225140] history num ops: 0
+[2025-10-22 11:01:41.014452] [I] [thread 1225140] order num ops: 100000
+[2025-10-22 11:01:41.014453] [I] [thread 1225140] new order num ops: 100000
+[2025-10-22 11:01:41.014454] [I] [thread 1225140] order line num ops: 1000062
+[2025-10-22 11:01:41.014455] [I] [thread 1225140] item num ops: 1000062
+[2025-10-22 11:01:41.014456] [I] [thread 1225140] stock num ops: 2000124
+[2025-10-22 11:01:41.014457] [I] [thread 1225140] Epoch 3 submission time: 961 us
+[2025-10-22 11:01:41.014458] [I] [thread 1225140] Initializing execution plan for GPU table warehouse
+[2025-10-22 11:01:41.014536] [I] [thread 1225140] Initializing execution plan for GPU table district
+[2025-10-22 11:01:41.014585] [I] [thread 1225140] Initializing execution plan for GPU table customer
+[2025-10-22 11:01:41.014633] [I] [thread 1225140] Initializing execution plan for GPU table history
+[2025-10-22 11:01:41.014637] [I] [thread 1225140] Initializing execution plan for GPU table new_order
+[2025-10-22 11:01:41.014684] [I] [thread 1225140] Initializing execution plan for GPU table order
+[2025-10-22 11:01:41.014738] [I] [thread 1225140] Initializing execution plan for GPU table order_line
+[2025-10-22 11:01:41.014786] [I] [thread 1225140] Initializing execution plan for GPU table item
+[2025-10-22 11:01:41.014833] [I] [thread 1225140] Initializing execution plan for GPU table stock
+[2025-10-22 11:01:41.015798] [I] [thread 1225140] Epoch 3 initialization time: 1338 us
+[2025-10-22 11:01:41.015802] [I] [thread 1225140] Epoch 3 exec_transfer time: 0 us
+[2025-10-22 11:01:41.021506] [I] [thread 1225140] Epoch 3 execution time: 5702 us
+[2025-10-22 11:01:41.021510] [I] [thread 1225140] Running epoch 4
+[2025-10-22 11:01:41.021511] [I] [thread 1225140] Epoch 4 cpu aux index time: 0 us
+ transferred these my 20400000 
+ transferred these my 400000 
+ transferrred this many 20400000 bytes 
+[2025-10-22 11:01:41.022308] [I] [thread 1225140] Transferred 20400000 bytes from GPU to CPU
+[2025-10-22 11:01:41.022358] [I] [thread 1225140] Epoch 4 index_transfer time: 844 us
+[2025-10-22 11:01:41.022806] [I] [thread 1225140] Epoch 4 gpu aux index time: 444 us
+[2025-10-22 11:01:41.022832] [I] [thread 1225140] Epoch 4 gpu aux index part2 time: 22 us
+[2025-10-22 11:01:41.023082] [T] [thread 1225140] Number of orders inserts: 100000
+[2025-10-22 11:01:41.023085] [T] [thread 1225140] Number of new orders inserts: 100000
+[2025-10-22 11:01:41.023086] [T] [thread 1225140] Number of order lines inserts: 998680
+[2025-10-22 11:01:41.023636] [T] [thread 1225140] Order free rows used: 400000
+[2025-10-22 11:01:41.023639] [T] [thread 1225140] New order free rows used: 400000
+[2025-10-22 11:01:41.023641] [T] [thread 1225140] Order line free rows used: 4000961
+[2025-10-22 11:01:41.025241] [I] [thread 1225140] Finished indexing transactions
+[2025-10-22 11:01:41.025245] [I] [thread 1225140] Epoch 4 indexing time: 2410 us
+[2025-10-22 11:01:41.025247] [I] [thread 1225140] Epoch 4 init_transfer time: 0 us
+[2025-10-22 11:01:41.026208] [I] [thread 1225140] num txns: 100000
+[2025-10-22 11:01:41.026212] [I] [thread 1225140] warehouse num ops: 100000
+[2025-10-22 11:01:41.026213] [I] [thread 1225140] district num ops: 200000
+[2025-10-22 11:01:41.026214] [I] [thread 1225140] customer num ops: 100000
+[2025-10-22 11:01:41.026215] [I] [thread 1225140] history num ops: 0
+[2025-10-22 11:01:41.026216] [I] [thread 1225140] order num ops: 100000
+[2025-10-22 11:01:41.026216] [I] [thread 1225140] new order num ops: 100000
+[2025-10-22 11:01:41.026218] [I] [thread 1225140] order line num ops: 998680
+[2025-10-22 11:01:41.026218] [I] [thread 1225140] item num ops: 998680
+[2025-10-22 11:01:41.026219] [I] [thread 1225140] stock num ops: 1997360
+[2025-10-22 11:01:41.026220] [I] [thread 1225140] Epoch 4 submission time: 972 us
+[2025-10-22 11:01:41.026222] [I] [thread 1225140] Initializing execution plan for GPU table warehouse
+[2025-10-22 11:01:41.026273] [I] [thread 1225140] Initializing execution plan for GPU table district
+[2025-10-22 11:01:41.026317] [I] [thread 1225140] Initializing execution plan for GPU table customer
+[2025-10-22 11:01:41.026366] [I] [thread 1225140] Initializing execution plan for GPU table history
+[2025-10-22 11:01:41.026370] [I] [thread 1225140] Initializing execution plan for GPU table new_order
+[2025-10-22 11:01:41.026415] [I] [thread 1225140] Initializing execution plan for GPU table order
+[2025-10-22 11:01:41.026461] [I] [thread 1225140] Initializing execution plan for GPU table order_line
+[2025-10-22 11:01:41.026509] [I] [thread 1225140] Initializing execution plan for GPU table item
+[2025-10-22 11:01:41.026555] [I] [thread 1225140] Initializing execution plan for GPU table stock
+[2025-10-22 11:01:41.027529] [I] [thread 1225140] Epoch 4 initialization time: 1307 us
+[2025-10-22 11:01:41.027533] [I] [thread 1225140] Epoch 4 exec_transfer time: 0 us
+[2025-10-22 11:01:41.033604] [I] [thread 1225140] Epoch 4 execution time: 6068 us
+[2025-10-22 11:01:41.033608] [I] [thread 1225140] Running epoch 5
+[2025-10-22 11:01:41.033610] [I] [thread 1225140] Epoch 5 cpu aux index time: 0 us
+ transferred these my 20400000 
+ transferred these my 400000 
+ transferrred this many 20400000 bytes 
+[2025-10-22 11:01:41.034411] [I] [thread 1225140] Transferred 20400000 bytes from GPU to CPU
+[2025-10-22 11:01:41.034460] [I] [thread 1225140] Epoch 5 index_transfer time: 848 us
+[2025-10-22 11:01:41.034912] [I] [thread 1225140] Epoch 5 gpu aux index time: 447 us
+[2025-10-22 11:01:41.034938] [I] [thread 1225140] Epoch 5 gpu aux index part2 time: 22 us
+[2025-10-22 11:01:41.035189] [T] [thread 1225140] Number of orders inserts: 100000
+[2025-10-22 11:01:41.035192] [T] [thread 1225140] Number of new orders inserts: 100000
+[2025-10-22 11:01:41.035193] [T] [thread 1225140] Number of order lines inserts: 999301
+[2025-10-22 11:01:41.035728] [T] [thread 1225140] Order free rows used: 500000
+[2025-10-22 11:01:41.035731] [T] [thread 1225140] New order free rows used: 500000
+[2025-10-22 11:01:41.035732] [T] [thread 1225140] Order line free rows used: 5000262
+[2025-10-22 11:01:41.037362] [I] [thread 1225140] Finished indexing transactions
+[2025-10-22 11:01:41.037367] [I] [thread 1225140] Epoch 5 indexing time: 2425 us
+[2025-10-22 11:01:41.037369] [I] [thread 1225140] Epoch 5 init_transfer time: 0 us
+[2025-10-22 11:01:41.038323] [I] [thread 1225140] num txns: 100000
+[2025-10-22 11:01:41.038326] [I] [thread 1225140] warehouse num ops: 100000
+[2025-10-22 11:01:41.038327] [I] [thread 1225140] district num ops: 200000
+[2025-10-22 11:01:41.038328] [I] [thread 1225140] customer num ops: 100000
+[2025-10-22 11:01:41.038329] [I] [thread 1225140] history num ops: 0
+[2025-10-22 11:01:41.038330] [I] [thread 1225140] order num ops: 100000
+[2025-10-22 11:01:41.038330] [I] [thread 1225140] new order num ops: 100000
+[2025-10-22 11:01:41.038331] [I] [thread 1225140] order line num ops: 999301
+[2025-10-22 11:01:41.038332] [I] [thread 1225140] item num ops: 999301
+[2025-10-22 11:01:41.038333] [I] [thread 1225140] stock num ops: 1998602
+[2025-10-22 11:01:41.038334] [I] [thread 1225140] Epoch 5 submission time: 963 us
+[2025-10-22 11:01:41.038335] [I] [thread 1225140] Initializing execution plan for GPU table warehouse
+[2025-10-22 11:01:41.038385] [I] [thread 1225140] Initializing execution plan for GPU table district
+[2025-10-22 11:01:41.038431] [I] [thread 1225140] Initializing execution plan for GPU table customer
+[2025-10-22 11:01:41.038481] [I] [thread 1225140] Initializing execution plan for GPU table history
+[2025-10-22 11:01:41.038485] [I] [thread 1225140] Initializing execution plan for GPU table new_order
+[2025-10-22 11:01:41.038530] [I] [thread 1225140] Initializing execution plan for GPU table order
+[2025-10-22 11:01:41.038577] [I] [thread 1225140] Initializing execution plan for GPU table order_line
+[2025-10-22 11:01:41.038625] [I] [thread 1225140] Initializing execution plan for GPU table item
+[2025-10-22 11:01:41.038677] [I] [thread 1225140] Initializing execution plan for GPU table stock
+[2025-10-22 11:01:41.039635] [I] [thread 1225140] Epoch 5 initialization time: 1298 us
+[2025-10-22 11:01:41.039639] [I] [thread 1225140] Epoch 5 exec_transfer time: 0 us
+[2025-10-22 11:01:41.045437] [I] [thread 1225140] Epoch 5 execution time: 5795 us

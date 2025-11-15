@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_masstree_index.dir/test_masstree_index.cpp.o CMakeFiles/test_masstree_index.dir/cmake_device_link.o -o test_masstree_index   -L/usr/lib/x86_64-linux-gnu/stubs  ../libepic.a ../lib/libgtest_main.a -ljemalloc ../lib/libgtest.a -lcudadevrt -lcudart_static -lrt -lpthread -ldl 

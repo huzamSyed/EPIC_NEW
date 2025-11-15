@@ -341,7 +341,7 @@ void __global__ perform_range_queries_kernel(GpuTxnArrayType txns, GpuTxnIndexAr
             break;
         }
         default:
-            assert(false);
+            
             break;
         }
 

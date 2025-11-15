@@ -60,7 +60,7 @@ def epic_tpcc_experiment():
     database = "epic"
     benchmark = "tpcc"
 
-    for num_warehouses in [1, 2, 4, 8, 16, 32, 64]:
+    for num_warehouses in [1, 2, 4, 8, 16, 32, 64,128]:
         for repeat in range(0, num_repeat):
             print_experiment_count()
             cmd = cmd_template.format(epic_driver_path, benchmark, database, num_warehouses, skew_factor,
@@ -295,7 +295,8 @@ def gacco_tpcc_epoch_size_experiment():
     num_txns_ranges = [[500, 1000, 2000, 3000, 4000],
                        [500, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 12000, 14000, 16000, 18000, 20000, 25000]]
 
-    for benchmark in ["tpccn", "tpccp"]:
+    for benchmark in ["tpccn", "tpccp"]:    # epic_tpcc_full_experiment()
+    # epic_cpu_tpcc_full_experiment()
         for num_warehouses, num_txns_range in zip(num_warehouses_range, num_txns_ranges):
             for num_txns in num_txns_range:
                 for repeat in range(0, num_repeat):
@@ -347,16 +348,16 @@ if __name__ == "__main__":
     if not os.path.exists(output_path):
         # If not, create the directory
         os.makedirs(output_path)
-    epic_tpcc_full_experiment()
-    epic_cpu_tpcc_full_experiment()
+    # epic_tpcc_full_experiment()
+    # epic_cpu_tpcc_full_experiment()
     epic_tpcc_experiment()
-    epic_cpu_tpcc_experiment()
-    epic_ycsb_experiment()
-    epic_cpu_ycsb_experiment()
-    gacco_ycsb_experiment()
-    gacco_tpcc_experiment()
-    epic_ycsb_epoch_size_experiment()
-    epic_tpcc_epoch_size_experiment()
-    epic_microbenchmark()
-    gacco_ycsb_epoch_size_experiment()
-    gacco_tpcc_epoch_size_experiment()
+    # epic_cpu_tpcc_experiment()
+    # epic_ycsb_experiment()
+    # epic_cpu_ycsb_experiment()
+    # gacco_ycsb_experiment()
+    # gacco_tpcc_experiment()
+    # epic_ycsb_epoch_size_experiment()
+    # epic_tpcc_epoch_size_experiment()
+    # epic_microbenchmark()
+    # gacco_ycsb_epoch_size_experiment()
+    # gacco_tpcc_epoch_size_experiment()

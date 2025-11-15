@@ -84,7 +84,8 @@ else ()
 endif ()
 
 include_directories(
-        ${CMAKE_SOURCE_DIR}
+        /usr/local/cuda-12.0/targets/x86_64-linux/include
+       	${CMAKE_SOURCE_DIR}
         ${CMAKE_SOURCE_DIR}/gpu_src
         ${CMAKE_SOURCE_DIR}/third_party/spdlog/include
         ${CMAKE_SOURCE_DIR}/third_party/masstree

@@ -66,7 +66,7 @@ public:
     BaseTxn *__device__ __host__ getTxn(size_t txn_id) const
     {
         assert(txn_id < num_txns);
-        assert(index[txn_id] < size);
+//        assert(index[txn_id] < size);
         return reinterpret_cast<BaseTxn *>(&txns[index[txn_id]]);
     }
 };

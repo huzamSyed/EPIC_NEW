@@ -1,0 +1,252 @@
+[
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/util_log.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/util_log.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/util_log.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/util_math.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/util_math.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/util_math.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/cpu_auxiliary_range_index.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/cpu_auxiliary_range_index.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/cpu_auxiliary_range_index.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/third_party/masstree/kvthread.cc.o -c /home/huzam/epic_new/epic-artifact/epic/third_party/masstree/kvthread.cc",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/third_party/masstree/kvthread.cc"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/third_party/masstree/string.cc.o -c /home/huzam/epic_new/epic-artifact/epic/third_party/masstree/string.cc",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/third_party/masstree/string.cc"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/third_party/masstree/straccum.cc.o -c /home/huzam/epic_new/epic-artifact/epic/third_party/masstree/straccum.cc",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/third_party/masstree/straccum.cc"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/benchmarks/ycsb.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/benchmarks/tpcc_txn.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_txn.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_txn.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/benchmarks/tpcc.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/benchmarks/tpcc_index.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_index.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_index.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/benchmarks/tpcc_txn_gen.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_txn_gen.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_txn_gen.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/txn_bridge.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/txn_bridge.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/txn_bridge.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/benchmarks/tpcc_cpu_executor.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_cpu_executor.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_cpu_executor.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/benchmarks/ycsb_cpu_executor.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_cpu_executor.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_cpu_executor.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gpu_src/epic_gpu.cu -o CMakeFiles/epic.dir/gpu_src/epic_gpu.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gpu_src/epic_gpu.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gpu_allocator.cu -o CMakeFiles/epic.dir/gpu_allocator.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gpu_allocator.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gpu_execution_planner.cu -o CMakeFiles/epic.dir/gpu_execution_planner.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gpu_execution_planner.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/gpu_ycsb.cu -o CMakeFiles/epic.dir/benchmarks/gpu_ycsb.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/gpu_ycsb.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gpu_txn_bridge.cu -o CMakeFiles/epic.dir/gpu_txn_bridge.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gpu_txn_bridge.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gpu_txn.cu -o CMakeFiles/epic.dir/gpu_txn.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gpu_txn.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/util_gpu_transfer.cu -o CMakeFiles/epic.dir/util_gpu_transfer.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/util_gpu_transfer.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_submitter.cu -o CMakeFiles/epic.dir/benchmarks/tpcc_gpu_submitter.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_submitter.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gpu_configuration.cu -o CMakeFiles/epic.dir/gpu_configuration.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gpu_configuration.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_executor.cu -o CMakeFiles/epic.dir/benchmarks/tpcc_gpu_executor.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_executor.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gpu_hashtable_index.cu -o CMakeFiles/epic.dir/gpu_hashtable_index.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gpu_hashtable_index.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/util_memory.cu -o CMakeFiles/epic.dir/util_memory.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/util_memory.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_index.cu -o CMakeFiles/epic.dir/benchmarks/tpcc_gpu_index.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_index.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_gpu_index.cu -o CMakeFiles/epic.dir/benchmarks/ycsb_gpu_index.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_gpu_index.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_gpu_submitter.cu -o CMakeFiles/epic.dir/benchmarks/ycsb_gpu_submitter.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_gpu_submitter.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_gpu_executor.cu -o CMakeFiles/epic.dir/benchmarks/ycsb_gpu_executor.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/ycsb_gpu_executor.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_aux_index.cu -o CMakeFiles/epic.dir/benchmarks/tpcc_gpu_aux_index.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_aux_index.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_txn.cu -o CMakeFiles/epic.dir/benchmarks/tpcc_gpu_txn.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/tpcc_gpu_txn.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/benchmarks/micro.cu -o CMakeFiles/epic.dir/benchmarks/micro.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/benchmarks/micro.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/gacco/benchmarks/tpcc.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/gacco/benchmarks/tpcc_txn_gen.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc_txn_gen.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc_txn_gen.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic.dir/gacco/benchmarks/ycsb.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/ycsb.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/ycsb.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gacco/gpu_execution_planner.cu -o CMakeFiles/epic.dir/gacco/gpu_execution_planner.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/gpu_execution_planner.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc_gpu_submitter.cu -o CMakeFiles/epic.dir/gacco/benchmarks/tpcc_gpu_submitter.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc_gpu_submitter.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc_gpu_executor.cu -o CMakeFiles/epic.dir/gacco/benchmarks/tpcc_gpu_executor.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/tpcc_gpu_executor.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/ycsb_gpu_submitter.cu -o CMakeFiles/epic.dir/gacco/benchmarks/ycsb_gpu_submitter.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/ycsb_gpu_submitter.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/ycsb_gpu_executor.cu -o CMakeFiles/epic.dir/gacco/benchmarks/ycsb_gpu_executor.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/gacco/benchmarks/ycsb_gpu_executor.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  -o CMakeFiles/epic_driver.dir/main.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/main.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/main.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_86,code=[compute_86,sm_86] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/micro_driver.cu -o CMakeFiles/micro_driver.dir/micro_driver.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/micro_driver.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build/tests",
+  "command": "/usr/bin/nvcc -forward-unknown-to-host-compiler -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include -isystem=/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/include -isystem=/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest  --expt-relaxed-constexpr --expt-extended-lambda --generate-code=arch=compute_52,code=[compute_52,sm_52] -x cu -dc /home/huzam/epic_new/epic-artifact/epic/tests/test_execution_planner.cu -o CMakeFiles/test_execution_planner.dir/test_execution_planner.cu.o",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/tests/test_execution_planner.cu"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build/tests",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest  -o CMakeFiles/test_masstree_index.dir/test_masstree_index.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/tests/test_masstree_index.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/tests/test_masstree_index.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build/tests",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest  -o CMakeFiles/test_tpcc_key_ordering.dir/test_tpcc_key_ordering.cpp.o -c /home/huzam/epic_new/epic-artifact/epic/tests/test_tpcc_key_ordering.cpp",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/tests/test_tpcc_key_ordering.cpp"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include -I/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock/include -I/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock/src/gmock-all.cc"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googlemock/src/gmock_main.cc"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include -I/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/include -I/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/src/gtest-all.cc"
+},
+{
+  "directory": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++ -DCACHE_LINE_SIZE=64 -DEPIC_CUDA_AVAILABLE -I/usr/local/cuda-12.0/targets/x86_64-linux/include -I/home/huzam/epic_new/epic-artifact/epic -I/home/huzam/epic_new/epic-artifact/epic/gpu_src -I/home/huzam/epic_new/epic-artifact/epic/third_party/spdlog/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/masstree -I/home/huzam/epic_new/epic-artifact/epic/third_party/gpubtree/include -I/home/huzam/epic_new/epic-artifact/epic/third_party/cuco/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/include -isystem /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/home/huzam/epic_new/epic-artifact/epic/build/_deps/googletest-src/googletest/src/gtest_main.cc"
+}
+]

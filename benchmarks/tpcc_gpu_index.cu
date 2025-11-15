@@ -148,6 +148,7 @@ void __device__ __forceinline__ indexTpccTxn(NewOrderTxnInput<FixedSizeTxn> *txn
         if (warehouse_found != index_view.warehouse_view.end())
         {
             index->warehouse_id = warehouse_found->second.load(cuda::std::memory_order_relaxed);
+            //printf(" this district id must be a lcoation %d \n",index->warehouse_id);
         }
         else
         {
@@ -163,6 +164,7 @@ void __device__ __forceinline__ indexTpccTxn(NewOrderTxnInput<FixedSizeTxn> *txn
         if (district_found != index_view.district_view.end())
         {
             index->district_id = district_found->second.load(cuda::std::memory_order_relaxed);
+         //   printf(" this district id must be a lcoation %d \n",index->district_id);
         }
         else
         {

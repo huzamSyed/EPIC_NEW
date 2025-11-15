@@ -77,7 +77,7 @@ int main(int argc, char **argv)
             }
             else if (bench == "tpcc")
             {
-                tpcc_config.txn_mix = {50, 50, 0, 0, 0};
+                tpcc_config.txn_mix = {100, 0, 0, 0, 0};
             }
             else if (bench == "tpccfull")
             {

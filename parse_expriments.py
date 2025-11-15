@@ -148,41 +148,82 @@ def epic_tpcc_experiment():
     database = "epic"
     benchmark = "tpcc"
 
-    csv_rows = [["num_warehouses", "index_tsf", "index", "init_tsf", "sub", "init", "exec_tsf", "exec", "total_time",
-                 "num_txns", "throughput"]]
+    # Use the canonical names in the CSV header
+    csv_rows = [["num_warehouses", "index_tsf","aux_idx1", "aux_idx2", "init_tsf", "sub", "init", "exec_tsf", "exec",
+                 "total_time", "num_txns", "throughput"]]
+
+    # Map any legacy aliases -> canonical keys
+    def canon(avg_times, k):
+        aliases = {
+            "aux_idx1": "aux_index1",
+            "aux_idx2": "aux_index2",
+        }
+        k2 = aliases.get(k, k)
+        return avg_times.get(k2, 0)
+
     for num_warehouses in [1, 2, 4, 8, 16, 32, 64]:
         parsed_times = []
         for repeat in range(0, num_repeat):
-            filename = output_file_template.format(benchmark, database, num_warehouses, skew_factor,
-                                                   fullread, cpu_exec_num_threads, num_epochs, num_txns,
-                                                   split_fields, commutative_ops, num_records,
-                                                   exec_device, repeat)
+            filename = output_file_template.format(
+                benchmark, database, num_warehouses, skew_factor,
+                fullread, cpu_exec_num_threads, num_epochs, num_txns,
+                split_fields, commutative_ops, num_records,
+                exec_device, repeat
+            )
             filepath = os.path.join(input_path, filename)
             with open(filepath, "r") as input_file:
                 lines = input_file.readlines()
                 parsed_time = parse_epic_output(lines)
                 if parsed_time is None:
-                    print("Error: parsed_time is None for {}".format(filename))
+                    print(f"Error: parsed_time is None for {filename}")
                     exit(1)
                 parsed_times.append(parsed_time)
+
+        # Average
         avg_times = {}
         for key in parsed_times[0].keys():
-            avg_times[key] = round(sum([parsed_time[key] for parsed_time in parsed_times]) / float(len(parsed_times)))
-        print("avg_times: {}".format(avg_times))
-        csv_row = [num_warehouses, avg_times["index_tsf"], avg_times["index"], avg_times["init_tsf"],
-                   avg_times["sub"], avg_times["init"], avg_times["exec_tsf"], avg_times["exec"]]
-        total_time = sum(
-            [avg_times["index"], avg_times["init_tsf"], avg_times["sub"], avg_times["init"], avg_times["exec_tsf"],
-             avg_times["exec"]])
+            avg_times[key] = round(sum(pt[key] for pt in parsed_times) / float(len(parsed_times)))
+        print(f"avg_times: {avg_times}")
+
+        # Pull values with canonicalization
+        row_vals = {
+            "index_tsf": canon(avg_times, "index_tsf"),
+            "init_tsf":  canon(avg_times, "init_tsf"),
+            "aux_index1": canon(avg_times, "aux_index1"),
+            "aux_index2": canon(avg_times, "aux_index2"),
+            "sub":       canon(avg_times, "sub"),
+            "init":      canon(avg_times, "init"),
+            "exec_tsf":  canon(avg_times, "exec_tsf"),
+            "exec":      canon(avg_times, "exec"),
+        }
+      #  avg_times["aux_index1"], avg_times["aux_index2"]
+
+        csv_row = [num_warehouses,
+                   row_vals["index_tsf"], row_vals["init_tsf"],row_vals["aux_index1"] ,row_vals["aux_index2"],row_vals["sub"], row_vals["init"],
+                   row_vals["exec_tsf"], row_vals["exec"]]
+
+        # Sum all stages (default 0 if missing)
+        total_time = sum(row_vals.values())
         csv_row.append(total_time)
+
         csv_row.append(num_txns)
-        csv_row.append(float(num_txns) / total_time)
+
+        # Throughput (txns per microsecond -> multiply by 1e6 for txns/sec)
+        throughput = (num_txns / total_time) * 1e6 if total_time else 0.0
+        csv_row.append(throughput)
+
+        print("the total txns are", num_txns)
+        print("the total time is", total_time)
+        print("throughput:", throughput)
+
         csv_rows.append(csv_row)
-    csv_filename = "epic_{}.csv".format(benchmark)
+
+    csv_filename = f"epic_{benchmark}.csv"
     csv_filepath = os.path.join(output_path, csv_filename)
     with open(csv_filepath, "w") as csv_file:
         writer = csv.writer(csv_file)
         writer.writerows(csv_rows)
+
 
 def epic_tpcc_full_experiment():
     database = "epic"
@@ -760,16 +801,6 @@ if __name__ == "__main__":
     if not os.path.exists(output_path):
         # If not, create the directory
         os.makedirs(output_path)
-    epic_ycsb_experiment()
     epic_tpcc_experiment()
-    epic_tpcc_full_experiment()
-    epic_cpu_tpcc_experiment()
-    epic_cpu_tpcc_full_experiment()
-    epic_cpu_ycsb_experiment()
-    gacco_ycsb_experiment()
-    gacco_tpcc_experiment()
-    epic_ycsb_epoch_size_experiment()
-    epic_tpcc_epoch_size_experiment()
-    epic_microbenchmark()
-    gacco_tpcc_epoch_size_experiment()
-    gacco_ycsb_epoch_size_experiment()
+    #epic_cpu_tpcc_full_experiment() 
+

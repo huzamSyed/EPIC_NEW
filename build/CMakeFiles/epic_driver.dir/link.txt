@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/epic_driver.dir/main.cpp.o CMakeFiles/epic_driver.dir/cmake_device_link.o -o epic_driver   -L/usr/lib/x86_64-linux-gnu/stubs  libepic.a -ljemalloc -lcudadevrt -lcudart_static -lrt -lpthread -ldl 

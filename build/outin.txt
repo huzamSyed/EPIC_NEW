@@ -1,0 +1,1025 @@
+[2025-09-28 18:04:57.834517] [I] [thread 224127] Configuring GPU...
+[2025-09-28 18:04:57.834528] [I] [thread 224127] GPU configuration succeeded.
+[2025-09-28 18:04:57.834690] [T] [thread 224127] Allocating 117.49MB bytes for GPU txn array
+[2025-09-28 18:04:58.133628] [T] [thread 224127] Allocating 390.63KB bytes for GPU txn array
+[2025-09-28 18:04:58.133723] [T] [thread 224127] Allocating 133.90MB bytes for GPU txn array
+[2025-09-28 18:04:58.133861] [T] [thread 224127] Allocating 390.63KB bytes for GPU txn array
+[2025-09-28 18:04:58.133874] [I] [thread 224127] initializing CpuAuxRangeIndex
+[2025-09-28 18:04:58.133878] [I] [thread 224127] getting thread id 224127
+[2025-09-28 18:04:58.222270] [I] [thread 224127] Num slots per district: 3156
+[2025-09-28 18:04:58.222291] [I] [thread 224127] CPU Aux index order_num_items memory size: 7.71MB
+[2025-09-28 18:04:58.222293] [I] [thread 224127] CPU Aux index order_customers memory size: 7.71MB
+[2025-09-28 18:04:58.222295] [I] [thread 224127] CPU Aux index order_items memory size: 115.58MB
+[2025-09-28 18:04:58.238074] [T] [thread 224127] Allocating 19.00KB bytes for temp storage
+[2025-09-28 18:04:58.238083] [I] [thread 224127] Finished constructing TpccGpuIndex
+[2025-09-28 18:04:58.238112] [I] [thread 224127] GPU memory usage: 2.29GB / 47.41GB
+[2025-09-28 18:04:58.238117] [T] [thread 224127] Allocating 19.45MB bytes for 100000 txns on GPU
+[2025-09-28 18:04:58.238119] [T] [thread 224127] Allocating 19.45MB bytes for GPU txn array
+[2025-09-28 18:04:58.238213] [T] [thread 224127] Allocating 390.63KB bytes for GPU txn array
+[2025-09-28 18:04:58.238237] [T] [thread 224127] Created a new stream for GPU copy with type P11CUstream_st
+[2025-09-28 18:04:58.238255] [T] [thread 224127] Created a new stream for GPU copy with type P11CUstream_st
+[2025-09-28 18:04:58.238263] [T] [thread 224127] Created a new stream for GPU copy with type P11CUstream_st
+[2025-09-28 18:04:58.238268] [T] [thread 224127] Created a new stream for GPU copy with type P11CUstream_st
+[2025-09-28 18:04:58.238276] [I] [thread 224127] Initializing GPU table warehouse
+[2025-09-28 18:04:58.238280] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.238289] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.238300] [T] [thread 224127] Allocating 1.53MB bytes for submitted ops
+[2025-09-28 18:04:58.238385] [T] [thread 224127] Allocating 1.53MB bytes for sorted ops
+[2025-09-28 18:04:58.238475] [T] [thread 224127] Allocating 781.25KB bytes for write ops before
+[2025-09-28 18:04:58.238554] [T] [thread 224127] Allocating 781.25KB bytes for write ops after
+[2025-09-28 18:04:58.238564] [T] [thread 224127] Allocating 195.38KB bytes for rw ops type
+[2025-09-28 18:04:58.238571] [T] [thread 224127] Allocating 781.25KB bytes for temp write ops before
+[2025-09-28 18:04:58.238649] [T] [thread 224127] Allocating 781.25KB bytes for rw locations
+[2025-09-28 18:04:58.238658] [T] [thread 224127] Allocating 781.25KB bytes for copy dep locations
+[2025-09-28 18:04:58.238735] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.238744] [T] [thread 224127] Allocating 6.10MB bytes for scratch array
+[2025-09-28 18:04:58.238824] [I] [thread 224127] Total allocated size for warehouse: 14.69MB
+[2025-09-28 18:04:58.238837] [I] [thread 224127] Initializing GPU table district
+[2025-09-28 18:04:58.238839] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.238848] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.238858] [T] [thread 224127] Allocating 1.53MB bytes for submitted ops
+[2025-09-28 18:04:58.238937] [T] [thread 224127] Allocating 1.53MB bytes for sorted ops
+[2025-09-28 18:04:58.239021] [T] [thread 224127] Allocating 781.25KB bytes for write ops before
+[2025-09-28 18:04:58.239105] [T] [thread 224127] Allocating 781.25KB bytes for write ops after
+[2025-09-28 18:04:58.239116] [T] [thread 224127] Allocating 195.38KB bytes for rw ops type
+[2025-09-28 18:04:58.239124] [T] [thread 224127] Allocating 781.25KB bytes for temp write ops before
+[2025-09-28 18:04:58.239207] [T] [thread 224127] Allocating 781.25KB bytes for rw locations
+[2025-09-28 18:04:58.239216] [T] [thread 224127] Allocating 781.25KB bytes for copy dep locations
+[2025-09-28 18:04:58.239292] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.239302] [T] [thread 224127] Allocating 6.10MB bytes for scratch array
+[2025-09-28 18:04:58.239382] [I] [thread 224127] Total allocated size for district: 14.69MB
+[2025-09-28 18:04:58.239389] [I] [thread 224127] Initializing GPU table customer
+[2025-09-28 18:04:58.239392] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.239401] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.239411] [T] [thread 224127] Allocating 15.26MB bytes for submitted ops
+[2025-09-28 18:04:58.239486] [T] [thread 224127] Allocating 15.26MB bytes for sorted ops
+[2025-09-28 18:04:58.239583] [T] [thread 224127] Allocating 7.63MB bytes for write ops before
+[2025-09-28 18:04:58.239657] [T] [thread 224127] Allocating 7.63MB bytes for write ops after
+[2025-09-28 18:04:58.239735] [T] [thread 224127] Allocating 1.91MB bytes for rw ops type
+[2025-09-28 18:04:58.239810] [T] [thread 224127] Allocating 7.63MB bytes for temp write ops before
+[2025-09-28 18:04:58.239901] [T] [thread 224127] Allocating 7.63MB bytes for rw locations
+[2025-09-28 18:04:58.239978] [T] [thread 224127] Allocating 7.63MB bytes for copy dep locations
+[2025-09-28 18:04:58.240090] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.240169] [T] [thread 224127] Allocating 61.04MB bytes for scratch array
+[2025-09-28 18:04:58.240263] [I] [thread 224127] Total allocated size for customer: 133.13MB
+[2025-09-28 18:04:58.240270] [I] [thread 224127] Initializing GPU table history
+[2025-09-28 18:04:58.240273] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.240282] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.240291] [T] [thread 224127] Allocating 781.25KB bytes for submitted ops
+[2025-09-28 18:04:58.240299] [T] [thread 224127] Allocating 781.25KB bytes for sorted ops
+[2025-09-28 18:04:58.240373] [T] [thread 224127] Allocating 390.62KB bytes for write ops before
+[2025-09-28 18:04:58.240384] [T] [thread 224127] Allocating 390.62KB bytes for write ops after
+[2025-09-28 18:04:58.240393] [T] [thread 224127] Allocating 97.75KB bytes for rw ops type
+[2025-09-28 18:04:58.240402] [T] [thread 224127] Allocating 390.62KB bytes for temp write ops before
+[2025-09-28 18:04:58.240409] [T] [thread 224127] Allocating 390.62KB bytes for rw locations
+[2025-09-28 18:04:58.240416] [T] [thread 224127] Allocating 390.62KB bytes for copy dep locations
+[2025-09-28 18:04:58.240443] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.240451] [T] [thread 224127] Allocating 3.05MB bytes for scratch array
+[2025-09-28 18:04:58.240533] [I] [thread 224127] Total allocated size for history: 8.11MB
+[2025-09-28 18:04:58.240540] [I] [thread 224127] Initializing GPU table new_order
+[2025-09-28 18:04:58.240542] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.240618] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.240629] [T] [thread 224127] Allocating 7.63MB bytes for submitted ops
+[2025-09-28 18:04:58.240706] [T] [thread 224127] Allocating 7.63MB bytes for sorted ops
+[2025-09-28 18:04:58.240780] [T] [thread 224127] Allocating 3.81MB bytes for write ops before
+[2025-09-28 18:04:58.240866] [T] [thread 224127] Allocating 3.81MB bytes for write ops after
+[2025-09-28 18:04:58.240946] [T] [thread 224127] Allocating 976.62KB bytes for rw ops type
+[2025-09-28 18:04:58.240962] [T] [thread 224127] Allocating 3.81MB bytes for temp write ops before
+[2025-09-28 18:04:58.241058] [T] [thread 224127] Allocating 3.81MB bytes for rw locations
+[2025-09-28 18:04:58.241132] [T] [thread 224127] Allocating 3.81MB bytes for copy dep locations
+[2025-09-28 18:04:58.241210] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.241286] [T] [thread 224127] Allocating 30.52MB bytes for scratch array
+[2025-09-28 18:04:58.241383] [I] [thread 224127] Total allocated size for new_order: 67.33MB
+[2025-09-28 18:04:58.241390] [I] [thread 224127] Initializing GPU table order
+[2025-09-28 18:04:58.241393] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.241415] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.241425] [T] [thread 224127] Allocating 15.26MB bytes for submitted ops
+[2025-09-28 18:04:58.241506] [T] [thread 224127] Allocating 15.26MB bytes for sorted ops
+[2025-09-28 18:04:58.241599] [T] [thread 224127] Allocating 7.63MB bytes for write ops before
+[2025-09-28 18:04:58.241673] [T] [thread 224127] Allocating 7.63MB bytes for write ops after
+[2025-09-28 18:04:58.241751] [T] [thread 224127] Allocating 1.91MB bytes for rw ops type
+[2025-09-28 18:04:58.241825] [T] [thread 224127] Allocating 7.63MB bytes for temp write ops before
+[2025-09-28 18:04:58.241927] [T] [thread 224127] Allocating 7.63MB bytes for rw locations
+[2025-09-28 18:04:58.242003] [T] [thread 224127] Allocating 7.63MB bytes for copy dep locations
+[2025-09-28 18:04:58.242097] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.242174] [T] [thread 224127] Allocating 61.04MB bytes for scratch array
+[2025-09-28 18:04:58.242268] [I] [thread 224127] Total allocated size for order: 133.13MB
+[2025-09-28 18:04:58.242347] [I] [thread 224127] Initializing GPU table order_line
+[2025-09-28 18:04:58.242352] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.242364] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.242375] [T] [thread 224127] Allocating 22.89MB bytes for submitted ops
+[2025-09-28 18:04:58.242470] [T] [thread 224127] Allocating 22.89MB bytes for sorted ops
+[2025-09-28 18:04:58.242560] [T] [thread 224127] Allocating 11.44MB bytes for write ops before
+[2025-09-28 18:04:58.242653] [T] [thread 224127] Allocating 11.44MB bytes for write ops after
+[2025-09-28 18:04:58.242728] [T] [thread 224127] Allocating 2.86MB bytes for rw ops type
+[2025-09-28 18:04:58.242804] [T] [thread 224127] Allocating 11.44MB bytes for temp write ops before
+[2025-09-28 18:04:58.242902] [T] [thread 224127] Allocating 11.44MB bytes for rw locations
+[2025-09-28 18:04:58.242980] [T] [thread 224127] Allocating 11.44MB bytes for copy dep locations
+[2025-09-28 18:04:58.243091] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.243103] [T] [thread 224127] Allocating 91.55MB bytes for scratch array
+[2025-09-28 18:04:58.243217] [I] [thread 224127] Total allocated size for order_line: 198.94MB
+[2025-09-28 18:04:58.243226] [I] [thread 224127] Initializing GPU table item
+[2025-09-28 18:04:58.243228] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.243309] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.243321] [T] [thread 224127] Allocating 11.44MB bytes for submitted ops
+[2025-09-28 18:04:58.243400] [T] [thread 224127] Allocating 11.44MB bytes for sorted ops
+[2025-09-28 18:04:58.243492] [T] [thread 224127] Allocating 5.72MB bytes for write ops before
+[2025-09-28 18:04:58.243572] [T] [thread 224127] Allocating 5.72MB bytes for write ops after
+[2025-09-28 18:04:58.243646] [T] [thread 224127] Allocating 1.43MB bytes for rw ops type
+[2025-09-28 18:04:58.243728] [T] [thread 224127] Allocating 5.72MB bytes for temp write ops before
+[2025-09-28 18:04:58.243801] [T] [thread 224127] Allocating 5.72MB bytes for rw locations
+[2025-09-28 18:04:58.243889] [T] [thread 224127] Allocating 5.72MB bytes for copy dep locations
+[2025-09-28 18:04:58.243965] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.243975] [T] [thread 224127] Allocating 45.78MB bytes for scratch array
+[2025-09-28 18:04:58.244073] [I] [thread 224127] Total allocated size for item: 100.23MB
+[2025-09-28 18:04:58.244080] [I] [thread 224127] Initializing GPU table stock
+[2025-09-28 18:04:58.244082] [T] [thread 224127] Allocating 390.75KB bytes for num ops
+[2025-09-28 18:04:58.244092] [T] [thread 224127] Allocating 390.75KB bytes for op offsets
+[2025-09-28 18:04:58.244102] [T] [thread 224127] Allocating 22.89MB bytes for submitted ops
+[2025-09-28 18:04:58.244190] [T] [thread 224127] Allocating 22.89MB bytes for sorted ops
+[2025-09-28 18:04:58.244280] [T] [thread 224127] Allocating 11.44MB bytes for write ops before
+[2025-09-28 18:04:58.244355] [T] [thread 224127] Allocating 11.44MB bytes for write ops after
+[2025-09-28 18:04:58.244443] [T] [thread 224127] Allocating 2.86MB bytes for rw ops type
+[2025-09-28 18:04:58.244517] [T] [thread 224127] Allocating 11.44MB bytes for temp write ops before
+[2025-09-28 18:04:58.244594] [T] [thread 224127] Allocating 11.44MB bytes for rw locations
+[2025-09-28 18:04:58.244681] [T] [thread 224127] Allocating 11.44MB bytes for copy dep locations
+[2025-09-28 18:04:58.244762] [T] [thread 224127] Allocating 781.38KB bytes for txn base pointer
+[2025-09-28 18:04:58.244855] [T] [thread 224127] Allocating 91.55MB bytes for scratch array
+[2025-09-28 18:04:58.244955] [I] [thread 224127] Total allocated size for stock: 198.94MB
+[2025-09-28 18:04:58.244977] [I] [thread 224127] GPU memory usage: 3.20GB / 47.41GB
+[2025-09-28 18:04:58.245011] [I] [thread 224127] Allocating records and versions
+[2025-09-28 18:04:58.245016] [I] [thread 224127] Warehouse record: 32.00KB, version: 12.21MB
+[2025-09-28 18:04:58.245121] [I] [thread 224127] District record: 320.00KB, version: 12.21MB
+[2025-09-28 18:04:58.245208] [I] [thread 224127] Customer record: 468.75MB, version: 12.21MB
+[2025-09-28 18:04:58.245414] [I] [thread 224127] NewOrder record: 165.04MB, version: 12.21MB
+[2025-09-28 18:04:58.245612] [I] [thread 224127] Order record: 493.16MB, version: 12.21MB
+[2025-09-28 18:04:58.245816] [I] [thread 224127] OrderLine record: 3.79GB, version: 183.11MB
+[2025-09-28 18:04:58.246236] [I] [thread 224127] Item record: 48.83MB, version: 183.11MB
+[2025-09-28 18:04:58.246422] [I] [thread 224127] Stock record: 1.53GB, version: 183.11MB
+[2025-09-28 18:04:58.246744] [I] [thread 224127] GPU memory usage: 10.27GB / 47.41GB
+[2025-09-28 18:04:58.246753] [I] [thread 224127] Loading initial data
+[2025-09-28 18:04:58.246755] [T] [thread 224127] Loading warehouse table
+[2025-09-28 18:04:58.255482] [T] [thread 224127] Loading district table
+[2025-09-28 18:04:58.255560] [T] [thread 224127] Loading customer table
+[2025-09-28 18:04:58.329059] [T] [thread 224127] Loading item table
+[2025-09-28 18:04:58.332166] [T] [thread 224127] Loading stock table
+[2025-09-28 18:04:58.554790] [T] [thread 224127] Loading order table
+[2025-09-28 18:04:59.888456] [I] [thread 224127] Finished loading initial data
+[2025-09-28 18:04:59.888532] [I] [thread 224127] GPU memory usage: 10.27GB / 47.41GB
+[2025-09-28 18:04:59.918226] [I] [thread 224127] Loading gpu aux index
+[2025-09-28 18:05:01.751106] [I] [thread 224127] Gpu aux index loaded in 1832859us
+[2025-09-28 18:05:01.751116] [I] [thread 224127] Validating gpu aux btree
+[2025-09-28 18:05:01.764467] [I] [thread 224127] Validation passed: gpu aux btree
+[2025-09-28 18:05:01.766706] [I] [thread 224127] Generating epoch 0
+[2025-09-28 18:05:01.903405] [I] [thread 224127] Running epoch 1
+[2025-09-28 18:05:01.903415] [I] [thread 224127] Epoch 1 cpu aux index time: 0 us
+[2025-09-28 18:05:01.907031] [I] [thread 224127] Epoch 1 index_transfer time: 3611 us
+[2025-09-28 18:05:01.907478] [I] [thread 224127] Epoch 1 gpu aux index time: 439 us
+[2025-09-28 18:05:01.907506] [I] [thread 224127] Epoch 1 gpu aux index part2 time: 23 us
+[2025-09-28 18:05:01.907760] [T] [thread 224127] Number of orders inserts: 100000
+[2025-09-28 18:05:01.907763] [T] [thread 224127] Number of new orders inserts: 100000
+[2025-09-28 18:05:01.907764] [T] [thread 224127] Number of order lines inserts: 999843
+[2025-09-28 18:05:01.908375] [T] [thread 224127] Order free rows used: 100000
+[2025-09-28 18:05:01.908378] [T] [thread 224127] New order free rows used: 100000
+[2025-09-28 18:05:01.908379] [T] [thread 224127] Order line free rows used: 999843
+[2025-09-28 18:05:01.910212] [I] [thread 224127] Finished indexing transactions
+[2025-09-28 18:05:01.910217] [I] [thread 224127] Epoch 1 indexing time: 2709 us
+[2025-09-28 18:05:01.910219] [I] [thread 224127] Epoch 1 init_transfer time: 0 us
+[2025-09-28 18:05:01.911214] [I] [thread 224127] num txns: 100000
+[2025-09-28 18:05:01.911218] [I] [thread 224127] warehouse num ops: 100000
+[2025-09-28 18:05:01.911219] [I] [thread 224127] district num ops: 200000
+[2025-09-28 18:05:01.911220] [I] [thread 224127] customer num ops: 100000
+[2025-09-28 18:05:01.911220] [I] [thread 224127] history num ops: 0
+[2025-09-28 18:05:01.911221] [I] [thread 224127] order num ops: 100000
+[2025-09-28 18:05:01.911222] [I] [thread 224127] new order num ops: 100000
+[2025-09-28 18:05:01.911223] [I] [thread 224127] order line num ops: 999843
+[2025-09-28 18:05:01.911224] [I] [thread 224127] item num ops: 999843
+[2025-09-28 18:05:01.911225] [I] [thread 224127] stock num ops: 1999686
+[2025-09-28 18:05:01.911226] [I] [thread 224127] Epoch 1 submission time: 1005 us
+[2025-09-28 18:05:01.911229] [I] [thread 224127] Initializing execution plan for GPU table warehouse
+[2025-09-28 18:05:01.911305] [I] [thread 224127] table[warehouse] num submitted ops 100000
+[2025-09-28 18:05:01.911308] [I] [thread 224127] table[warehouse] op0: record[0] txn[108] rw[0] offset[0] 
+[2025-09-28 18:05:01.911310] [I] [thread 224127] table[warehouse] op1: record[0] txn[188] rw[0] offset[0] 
+[2025-09-28 18:05:01.911313] [I] [thread 224127] table[warehouse] op2: record[0] txn[206] rw[0] offset[0] 
+[2025-09-28 18:05:01.911315] [I] [thread 224127] table[warehouse] op3: record[0] txn[346] rw[0] offset[0] 
+[2025-09-28 18:05:01.911317] [I] [thread 224127] table[warehouse] op4: record[0] txn[378] rw[0] offset[0] 
+[2025-09-28 18:05:01.911318] [I] [thread 224127] table[warehouse] op5: record[0] txn[439] rw[0] offset[0] 
+[2025-09-28 18:05:01.911320] [I] [thread 224127] table[warehouse] op6: record[0] txn[500] rw[0] offset[0] 
+[2025-09-28 18:05:01.911323] [I] [thread 224127] table[warehouse] op7: record[0] txn[514] rw[0] offset[0] 
+[2025-09-28 18:05:01.911325] [I] [thread 224127] table[warehouse] op8: record[0] txn[820] rw[0] offset[0] 
+[2025-09-28 18:05:01.911327] [I] [thread 224127] table[warehouse] op9: record[0] txn[951] rw[0] offset[0] 
+[2025-09-28 18:05:01.911329] [I] [thread 224127] table[warehouse] op10: record[0] txn[1070] rw[0] offset[0] 
+[2025-09-28 18:05:01.911330] [I] [thread 224127] table[warehouse] op11: record[0] txn[1191] rw[0] offset[0] 
+[2025-09-28 18:05:01.911333] [I] [thread 224127] table[warehouse] op12: record[0] txn[1284] rw[0] offset[0] 
+[2025-09-28 18:05:01.911334] [I] [thread 224127] table[warehouse] op13: record[0] txn[1355] rw[0] offset[0] 
+[2025-09-28 18:05:01.911336] [I] [thread 224127] table[warehouse] op14: record[0] txn[1720] rw[0] offset[0] 
+[2025-09-28 18:05:01.911338] [I] [thread 224127] table[warehouse] op15: record[0] txn[1836] rw[0] offset[0] 
+[2025-09-28 18:05:01.911339] [I] [thread 224127] table[warehouse] op16: record[0] txn[1989] rw[0] offset[0] 
+[2025-09-28 18:05:01.911344] [I] [thread 224127] table[warehouse] op17: record[0] txn[2014] rw[0] offset[0] 
+[2025-09-28 18:05:01.911345] [I] [thread 224127] table[warehouse] op18: record[0] txn[2063] rw[0] offset[0] 
+ the init in is 0.000337 
+[2025-09-28 18:05:01.911347] [I] [thread 224127] table[warehouse] op19: record[0] txn[2212] rw[0] offset[0] 
+[2025-09-28 18:05:01.911349] [I] [thread 224127] table[warehouse] op20: record[0] txn[2440] rw[0] offset[0] 
+[2025-09-28 18:05:01.911351] [I] [thread 224127] table[warehouse] op21: record[0] txn[2734] rw[0] offset[0] 
+[2025-09-28 18:05:01.911353] [I] [thread 224127] table[warehouse] op22: record[0] txn[2736] rw[0] offset[0] 
+[2025-09-28 18:05:01.911355] [I] [thread 224127] table[warehouse] op23: record[0] txn[2812] rw[0] offset[0] 
+[2025-09-28 18:05:01.911357] [I] [thread 224127] table[warehouse] op24: record[0] txn[2840] rw[0] offset[0] 
+[2025-09-28 18:05:01.911358] [I] [thread 224127] table[warehouse] op25: record[0] txn[2974] rw[0] offset[0] 
+[2025-09-28 18:05:01.911360] [I] [thread 224127] table[warehouse] op26: record[0] txn[3041] rw[0] offset[0] 
+[2025-09-28 18:05:01.911362] [I] [thread 224127] table[warehouse] op27: record[0] txn[3092] rw[0] offset[0] 
+[2025-09-28 18:05:01.911364] [I] [thread 224127] table[warehouse] op28: record[0] txn[3177] rw[0] offset[0] 
+[2025-09-28 18:05:01.911366] [I] [thread 224127] table[warehouse] op29: record[0] txn[3210] rw[0] offset[0] 
+[2025-09-28 18:05:01.911367] [I] [thread 224127] table[warehouse] op30: record[0] txn[3237] rw[0] offset[0] 
+[2025-09-28 18:05:01.911369] [I] [thread 224127] table[warehouse] op31: record[0] txn[3286] rw[0] offset[0] 
+[2025-09-28 18:05:01.911371] [I] [thread 224127] table[warehouse] op32: record[0] txn[3293] rw[0] offset[0] 
+[2025-09-28 18:05:01.911375] [I] [thread 224127] table[warehouse] op33: record[0] txn[3335] rw[0] offset[0] 
+[2025-09-28 18:05:01.911376] [I] [thread 224127] table[warehouse] op34: record[0] txn[3390] rw[0] offset[0] 
+[2025-09-28 18:05:01.911378] [I] [thread 224127] table[warehouse] op35: record[0] txn[3460] rw[0] offset[0] 
+[2025-09-28 18:05:01.911380] [I] [thread 224127] table[warehouse] op36: record[0] txn[3605] rw[0] offset[0] 
+[2025-09-28 18:05:01.911381] [I] [thread 224127] table[warehouse] op37: record[0] txn[3626] rw[0] offset[0] 
+[2025-09-28 18:05:01.911385] [I] [thread 224127] table[warehouse] op38: record[0] txn[3636] rw[0] offset[0] 
+[2025-09-28 18:05:01.911387] [I] [thread 224127] table[warehouse] op39: record[0] txn[3857] rw[0] offset[0] 
+[2025-09-28 18:05:01.911388] [I] [thread 224127] table[warehouse] op40: record[0] txn[3873] rw[0] offset[0] 
+[2025-09-28 18:05:01.911390] [I] [thread 224127] table[warehouse] op41: record[0] txn[3925] rw[0] offset[0] 
+[2025-09-28 18:05:01.911392] [I] [thread 224127] table[warehouse] op42: record[0] txn[4011] rw[0] offset[0] 
+[2025-09-28 18:05:01.911406] [I] [thread 224127] table[warehouse] op43: record[0] txn[4053] rw[0] offset[0] 
+[2025-09-28 18:05:01.911408] [I] [thread 224127] table[warehouse] op44: record[0] txn[4054] rw[0] offset[0] 
+[2025-09-28 18:05:01.911410] [I] [thread 224127] table[warehouse] op45: record[0] txn[4074] rw[0] offset[0] 
+ the init in is 0.000318 
+[2025-09-28 18:05:01.911411] [I] [thread 224127] table[warehouse] op46: record[0] txn[4102] rw[0] offset[0] 
+[2025-09-28 18:05:01.911413] [I] [thread 224127] table[warehouse] op47: record[0] txn[4108] rw[0] offset[0] 
+[2025-09-28 18:05:01.911414] [I] [thread 224127] table[warehouse] op48: record[0] txn[4129] rw[0] offset[0] 
+[2025-09-28 18:05:01.911416] [I] [thread 224127] table[warehouse] op49: record[0] txn[4150] rw[0] offset[0] 
+[2025-09-28 18:05:01.911418] [I] [thread 224127] table[warehouse] op50: record[0] txn[4178] rw[0] offset[0] 
+[2025-09-28 18:05:01.911420] [I] [thread 224127] table[warehouse] op51: record[0] txn[4217] rw[0] offset[0] 
+[2025-09-28 18:05:01.911421] [I] [thread 224127] table[warehouse] op52: record[0] txn[4220] rw[0] offset[0] 
+[2025-09-28 18:05:01.911423] [I] [thread 224127] table[warehouse] op53: record[0] txn[4299] rw[0] offset[0] 
+[2025-09-28 18:05:01.911424] [I] [thread 224127] table[warehouse] op54: record[0] txn[4320] rw[0] offset[0] 
+[2025-09-28 18:05:01.911433] [I] [thread 224127] table[warehouse] op55: record[0] txn[4373] rw[0] offset[0] 
+[2025-09-28 18:05:01.911435] [I] [thread 224127] table[warehouse] op56: record[0] txn[4536] rw[0] offset[0] 
+[2025-09-28 18:05:01.911437] [I] [thread 224127] table[warehouse] op57: record[0] txn[4559] rw[0] offset[0] 
+[2025-09-28 18:05:01.911446] [I] [thread 224127] table[warehouse] op58: record[0] txn[4589] rw[0] offset[0] 
+[2025-09-28 18:05:01.911447] [I] [thread 224127] table[warehouse] op59: record[0] txn[4620] rw[0] offset[0] 
+[2025-09-28 18:05:01.911449] [I] [thread 224127] table[warehouse] op60: record[0] txn[4628] rw[0] offset[0] 
+[2025-09-28 18:05:01.911453] [I] [thread 224127] table[warehouse] op61: record[0] txn[4814] rw[0] offset[0] 
+[2025-09-28 18:05:01.911455] [I] [thread 224127] table[warehouse] op62: record[0] txn[4844] rw[0] offset[0] 
+[2025-09-28 18:05:01.911457] [I] [thread 224127] table[warehouse] op63: record[0] txn[4877] rw[0] offset[0] 
+[2025-09-28 18:05:01.911458] [I] [thread 224127] table[warehouse] op64: record[0] txn[4886] rw[0] offset[0] 
+[2025-09-28 18:05:01.911460] [I] [thread 224127] table[warehouse] op65: record[0] txn[4952] rw[0] offset[0] 
+[2025-09-28 18:05:01.911469] [I] [thread 224127] table[warehouse] op66: record[0] txn[4959] rw[0] offset[0] 
+[2025-09-28 18:05:01.911471] [I] [thread 224127] table[warehouse] op67: record[0] txn[4979] rw[0] offset[0] 
+[2025-09-28 18:05:01.911473] [I] [thread 224127] table[warehouse] op68: record[0] txn[5113] rw[0] offset[0] 
+[2025-09-28 18:05:01.911475] [I] [thread 224127] table[warehouse] op69: record[0] txn[5202] rw[0] offset[0] 
+[2025-09-28 18:05:01.911477] [I] [thread 224127] table[warehouse] op70: record[0] txn[5226] rw[0] offset[0] 
+[2025-09-28 18:05:01.911478] [I] [thread 224127] table[warehouse] op71: record[0] txn[5475] rw[0] offset[0] 
+[2025-09-28 18:05:01.911480] [I] [thread 224127] table[warehouse] op72: record[0] txn[5501] rw[0] offset[0] 
+[2025-09-28 18:05:01.911482] [I] [thread 224127] table[warehouse] op73: record[0] txn[5620] rw[0] offset[0] 
+ the init in is 0.000285 
+[2025-09-28 18:05:01.911491] [I] [thread 224127] table[warehouse] op74: record[0] txn[5683] rw[0] offset[0] 
+[2025-09-28 18:05:01.911493] [I] [thread 224127] table[warehouse] op75: record[0] txn[5774] rw[0] offset[0] 
+[2025-09-28 18:05:01.911494] [I] [thread 224127] table[warehouse] op76: record[0] txn[5775] rw[0] offset[0] 
+[2025-09-28 18:05:01.911498] [I] [thread 224127] table[warehouse] op77: record[0] txn[5781] rw[0] offset[0] 
+[2025-09-28 18:05:01.911500] [I] [thread 224127] table[warehouse] op78: record[0] txn[5799] rw[0] offset[0] 
+[2025-09-28 18:05:01.911501] [I] [thread 224127] table[warehouse] op79: record[0] txn[5820] rw[0] offset[0] 
+[2025-09-28 18:05:01.911503] [I] [thread 224127] table[warehouse] op80: record[0] txn[5861] rw[0] offset[0] 
+[2025-09-28 18:05:01.911504] [I] [thread 224127] table[warehouse] op81: record[0] txn[5950] rw[0] offset[0] 
+[2025-09-28 18:05:01.911506] [I] [thread 224127] table[warehouse] op82: record[0] txn[5960] rw[0] offset[0] 
+[2025-09-28 18:05:01.911508] [I] [thread 224127] table[warehouse] op83: record[0] txn[5968] rw[0] offset[0] 
+[2025-09-28 18:05:01.911510] [I] [thread 224127] table[warehouse] op84: record[0] txn[5991] rw[0] offset[0] 
+[2025-09-28 18:05:01.911511] [I] [thread 224127] table[warehouse] op85: record[0] txn[6022] rw[0] offset[0] 
+[2025-09-28 18:05:01.911513] [I] [thread 224127] table[warehouse] op86: record[0] txn[6091] rw[0] offset[0] 
+[2025-09-28 18:05:01.911514] [I] [thread 224127] table[warehouse] op87: record[0] txn[6100] rw[0] offset[0] 
+[2025-09-28 18:05:01.911516] [I] [thread 224127] table[warehouse] op88: record[0] txn[6296] rw[0] offset[0] 
+[2025-09-28 18:05:01.911518] [I] [thread 224127] table[warehouse] op89: record[0] txn[6328] rw[0] offset[0] 
+[2025-09-28 18:05:01.911520] [I] [thread 224127] table[warehouse] op90: record[0] txn[6384] rw[0] offset[0] 
+[2025-09-28 18:05:01.911522] [I] [thread 224127] table[warehouse] op91: record[0] txn[6387] rw[0] offset[0] 
+[2025-09-28 18:05:01.911523] [I] [thread 224127] table[warehouse] op92: record[0] txn[6507] rw[0] offset[0] 
+[2025-09-28 18:05:01.911525] [I] [thread 224127] table[warehouse] op93: record[0] txn[6571] rw[0] offset[0] 
+[2025-09-28 18:05:01.911527] [I] [thread 224127] table[warehouse] op94: record[0] txn[6577] rw[0] offset[0] 
+[2025-09-28 18:05:01.911529] [I] [thread 224127] table[warehouse] op95: record[0] txn[6590] rw[0] offset[0] 
+[2025-09-28 18:05:01.911530] [I] [thread 224127] table[warehouse] op96: record[0] txn[6618] rw[0] offset[0] 
+[2025-09-28 18:05:01.911532] [I] [thread 224127] table[warehouse] op97: record[0] txn[6647] rw[0] offset[0] 
+[2025-09-28 18:05:01.911534] [I] [thread 224127] table[warehouse] op98: record[0] txn[6686] rw[0] offset[0] 
+[2025-09-28 18:05:01.911535] [I] [thread 224127] table[warehouse] op99: record[0] txn[6724] rw[0] offset[0] 
+[2025-09-28 18:05:01.911581] [I] [thread 224127] Initializing execution plan for GPU table district
+[2025-09-28 18:05:01.911657] [I] [thread 224127] table[district] num submitted ops 200000
+[2025-09-28 18:05:01.911668] [I] [thread 224127] table[district] op0: record[0] txn[439] rw[0] offset[1] 
+ the init in is 0.000309 
+[2025-09-28 18:05:01.911670] [I] [thread 224127] table[district] op1: record[0] txn[439] rw[1] offset[2] 
+[2025-09-28 18:05:01.911679] [I] [thread 224127] table[district] op2: record[0] txn[3092] rw[0] offset[1] 
+[2025-09-28 18:05:01.911681] [I] [thread 224127] table[district] op3: record[0] txn[3092] rw[1] offset[2] 
+[2025-09-28 18:05:01.911682] [I] [thread 224127] table[district] op4: record[0] txn[3210] rw[0] offset[1] 
+[2025-09-28 18:05:01.911686] [I] [thread 224127] table[district] op5: record[0] txn[3210] rw[1] offset[2] 
+[2025-09-28 18:05:01.911688] [I] [thread 224127] table[district] op6: record[0] txn[4217] rw[0] offset[1] 
+[2025-09-28 18:05:01.911690] [I] [thread 224127] table[district] op7: record[0] txn[4217] rw[1] offset[2] 
+[2025-09-28 18:05:01.911691] [I] [thread 224127] table[district] op8: record[0] txn[4320] rw[0] offset[1] 
+[2025-09-28 18:05:01.911693] [I] [thread 224127] table[district] op9: record[0] txn[4320] rw[1] offset[2] 
+[2025-09-28 18:05:01.911702] [I] [thread 224127] table[district] op10: record[0] txn[4814] rw[0] offset[1] 
+[2025-09-28 18:05:01.911704] [I] [thread 224127] table[district] op11: record[0] txn[4814] rw[1] offset[2] 
+[2025-09-28 18:05:01.911706] [I] [thread 224127] table[district] op12: record[0] txn[4979] rw[0] offset[1] 
+[2025-09-28 18:05:01.911710] [I] [thread 224127] table[district] op13: record[0] txn[4979] rw[1] offset[2] 
+[2025-09-28 18:05:01.911711] [I] [thread 224127] table[district] op14: record[0] txn[5620] rw[0] offset[1] 
+[2025-09-28 18:05:01.911713] [I] [thread 224127] table[district] op15: record[0] txn[5620] rw[1] offset[2] 
+[2025-09-28 18:05:01.911715] [I] [thread 224127] table[district] op16: record[0] txn[6022] rw[0] offset[1] 
+[2025-09-28 18:05:01.911717] [I] [thread 224127] table[district] op17: record[0] txn[6022] rw[1] offset[2] 
+[2025-09-28 18:05:01.911719] [I] [thread 224127] table[district] op18: record[0] txn[6796] rw[0] offset[1] 
+[2025-09-28 18:05:01.911720] [I] [thread 224127] table[district] op19: record[0] txn[6796] rw[1] offset[2] 
+[2025-09-28 18:05:01.911722] [I] [thread 224127] table[district] op20: record[0] txn[7753] rw[0] offset[1] 
+[2025-09-28 18:05:01.911724] [I] [thread 224127] table[district] op21: record[0] txn[7753] rw[1] offset[2] 
+[2025-09-28 18:05:01.911725] [I] [thread 224127] table[district] op22: record[0] txn[7861] rw[0] offset[1] 
+[2025-09-28 18:05:01.911728] [I] [thread 224127] table[district] op23: record[0] txn[7861] rw[1] offset[2] 
+[2025-09-28 18:05:01.911731] [I] [thread 224127] table[district] op24: record[0] txn[8485] rw[0] offset[1] 
+[2025-09-28 18:05:01.911733] [I] [thread 224127] table[district] op25: record[0] txn[8485] rw[1] offset[2] 
+[2025-09-28 18:05:01.911735] [I] [thread 224127] table[district] op26: record[0] txn[8846] rw[0] offset[1] 
+[2025-09-28 18:05:01.911736] [I] [thread 224127] table[district] op27: record[0] txn[8846] rw[1] offset[2] 
+[2025-09-28 18:05:01.911738] [I] [thread 224127] table[district] op28: record[0] txn[10299] rw[0] offset[1] 
+[2025-09-28 18:05:01.911740] [I] [thread 224127] table[district] op29: record[0] txn[10299] rw[1] offset[2] 
+ the init in is 0.000308 
+[2025-09-28 18:05:01.911742] [I] [thread 224127] table[district] op30: record[0] txn[10662] rw[0] offset[1] 
+[2025-09-28 18:05:01.911743] [I] [thread 224127] table[district] op31: record[0] txn[10662] rw[1] offset[2] 
+[2025-09-28 18:05:01.911745] [I] [thread 224127] table[district] op32: record[0] txn[10909] rw[0] offset[1] 
+[2025-09-28 18:05:01.911747] [I] [thread 224127] table[district] op33: record[0] txn[10909] rw[1] offset[2] 
+[2025-09-28 18:05:01.911748] [I] [thread 224127] table[district] op34: record[0] txn[11808] rw[0] offset[1] 
+[2025-09-28 18:05:01.911750] [I] [thread 224127] table[district] op35: record[0] txn[11808] rw[1] offset[2] 
+[2025-09-28 18:05:01.911752] [I] [thread 224127] table[district] op36: record[0] txn[12290] rw[0] offset[1] 
+[2025-09-28 18:05:01.911754] [I] [thread 224127] table[district] op37: record[0] txn[12290] rw[1] offset[2] 
+[2025-09-28 18:05:01.911755] [I] [thread 224127] table[district] op38: record[0] txn[12314] rw[0] offset[1] 
+[2025-09-28 18:05:01.911757] [I] [thread 224127] table[district] op39: record[0] txn[12314] rw[1] offset[2] 
+[2025-09-28 18:05:01.911759] [I] [thread 224127] table[district] op40: record[0] txn[12431] rw[0] offset[1] 
+[2025-09-28 18:05:01.911762] [I] [thread 224127] table[district] op41: record[0] txn[12431] rw[1] offset[2] 
+[2025-09-28 18:05:01.911764] [I] [thread 224127] table[district] op42: record[0] txn[12857] rw[0] offset[1] 
+[2025-09-28 18:05:01.911766] [I] [thread 224127] table[district] op43: record[0] txn[12857] rw[1] offset[2] 
+[2025-09-28 18:05:01.911767] [I] [thread 224127] table[district] op44: record[0] txn[14511] rw[0] offset[1] 
+[2025-09-28 18:05:01.911769] [I] [thread 224127] table[district] op45: record[0] txn[14511] rw[1] offset[2] 
+[2025-09-28 18:05:01.911771] [I] [thread 224127] table[district] op46: record[0] txn[14524] rw[0] offset[1] 
+[2025-09-28 18:05:01.911773] [I] [thread 224127] table[district] op47: record[0] txn[14524] rw[1] offset[2] 
+[2025-09-28 18:05:01.911775] [I] [thread 224127] table[district] op48: record[0] txn[14632] rw[0] offset[1] 
+[2025-09-28 18:05:01.911776] [I] [thread 224127] table[district] op49: record[0] txn[14632] rw[1] offset[2] 
+[2025-09-28 18:05:01.911778] [I] [thread 224127] table[district] op50: record[0] txn[16941] rw[0] offset[1] 
+[2025-09-28 18:05:01.911779] [I] [thread 224127] table[district] op51: record[0] txn[16941] rw[1] offset[2] 
+[2025-09-28 18:05:01.911781] [I] [thread 224127] table[district] op52: record[0] txn[18054] rw[0] offset[1] 
+[2025-09-28 18:05:01.911784] [I] [thread 224127] table[district] op53: record[0] txn[18054] rw[1] offset[2] 
+[2025-09-28 18:05:01.911785] [I] [thread 224127] table[district] op54: record[0] txn[19008] rw[0] offset[1] 
+[2025-09-28 18:05:01.911787] [I] [thread 224127] table[district] op55: record[0] txn[19008] rw[1] offset[2] 
+[2025-09-28 18:05:01.911788] [I] [thread 224127] table[district] op56: record[0] txn[19416] rw[0] offset[1] 
+[2025-09-28 18:05:01.911790] [I] [thread 224127] table[district] op57: record[0] txn[19416] rw[1] offset[2] 
+[2025-09-28 18:05:01.911793] [I] [thread 224127] table[district] op58: record[0] txn[19780] rw[0] offset[1] 
+[2025-09-28 18:05:01.911795] [I] [thread 224127] table[district] op59: record[0] txn[19780] rw[1] offset[2] 
+[2025-09-28 18:05:01.911797] [I] [thread 224127] table[district] op60: record[0] txn[20515] rw[0] offset[1] 
+[2025-09-28 18:05:01.911799] [I] [thread 224127] table[district] op61: record[0] txn[20515] rw[1] offset[2] 
+[2025-09-28 18:05:01.911801] [I] [thread 224127] table[district] op62: record[0] txn[20766] rw[0] offset[1] 
+[2025-09-28 18:05:01.911805] [I] [thread 224127] table[district] op63: record[0] txn[20766] rw[1] offset[2] 
+[2025-09-28 18:05:01.911807] [I] [thread 224127] table[district] op64: record[0] txn[20934] rw[0] offset[1] 
+[2025-09-28 18:05:01.911808] [I] [thread 224127] table[district] op65: record[0] txn[20934] rw[1] offset[2] 
+[2025-09-28 18:05:01.911810] [I] [thread 224127] table[district] op66: record[0] txn[20951] rw[0] offset[1] 
+[2025-09-28 18:05:01.911812] [I] [thread 224127] table[district] op67: record[0] txn[20951] rw[1] offset[2] 
+[2025-09-28 18:05:01.911815] [I] [thread 224127] table[district] op68: record[0] txn[21166] rw[0] offset[1] 
+[2025-09-28 18:05:01.911817] [I] [thread 224127] table[district] op69: record[0] txn[21166] rw[1] offset[2] 
+ the init in is 0.000417 
+[2025-09-28 18:05:01.911819] [I] [thread 224127] table[district] op70: record[0] txn[21937] rw[0] offset[1] 
+[2025-09-28 18:05:01.911821] [I] [thread 224127] table[district] op71: record[0] txn[21937] rw[1] offset[2] 
+[2025-09-28 18:05:01.911822] [I] [thread 224127] table[district] op72: record[0] txn[22402] rw[0] offset[1] 
+[2025-09-28 18:05:01.911836] [I] [thread 224127] table[district] op73: record[0] txn[22402] rw[1] offset[2] 
+[2025-09-28 18:05:01.911838] [I] [thread 224127] table[district] op74: record[0] txn[23316] rw[0] offset[1] 
+[2025-09-28 18:05:01.911840] [I] [thread 224127] table[district] op75: record[0] txn[23316] rw[1] offset[2] 
+[2025-09-28 18:05:01.911841] [I] [thread 224127] table[district] op76: record[0] txn[23449] rw[0] offset[1] 
+[2025-09-28 18:05:01.911843] [I] [thread 224127] table[district] op77: record[0] txn[23449] rw[1] offset[2] 
+[2025-09-28 18:05:01.911844] [I] [thread 224127] table[district] op78: record[0] txn[23945] rw[0] offset[1] 
+[2025-09-28 18:05:01.911846] [I] [thread 224127] table[district] op79: record[0] txn[23945] rw[1] offset[2] 
+[2025-09-28 18:05:01.911848] [I] [thread 224127] table[district] op80: record[0] txn[24588] rw[0] offset[1] 
+[2025-09-28 18:05:01.911849] [I] [thread 224127] table[district] op81: record[0] txn[24588] rw[1] offset[2] 
+[2025-09-28 18:05:01.911851] [I] [thread 224127] table[district] op82: record[0] txn[24630] rw[0] offset[1] 
+[2025-09-28 18:05:01.911852] [I] [thread 224127] table[district] op83: record[0] txn[24630] rw[1] offset[2] 
+[2025-09-28 18:05:01.911854] [I] [thread 224127] table[district] op84: record[0] txn[24783] rw[0] offset[1] 
+[2025-09-28 18:05:01.911855] [I] [thread 224127] table[district] op85: record[0] txn[24783] rw[1] offset[2] 
+[2025-09-28 18:05:01.911857] [I] [thread 224127] table[district] op86: record[0] txn[24792] rw[0] offset[1] 
+[2025-09-28 18:05:01.911858] [I] [thread 224127] table[district] op87: record[0] txn[24792] rw[1] offset[2] 
+[2025-09-28 18:05:01.911860] [I] [thread 224127] table[district] op88: record[0] txn[25822] rw[0] offset[1] 
+[2025-09-28 18:05:01.911864] [I] [thread 224127] table[district] op89: record[0] txn[25822] rw[1] offset[2] 
+[2025-09-28 18:05:01.911866] [I] [thread 224127] table[district] op90: record[0] txn[25942] rw[0] offset[1] 
+[2025-09-28 18:05:01.911867] [I] [thread 224127] table[district] op91: record[0] txn[25942] rw[1] offset[2] 
+[2025-09-28 18:05:01.911869] [I] [thread 224127] table[district] op92: record[0] txn[26801] rw[0] offset[1] 
+[2025-09-28 18:05:01.911871] [I] [thread 224127] table[district] op93: record[0] txn[26801] rw[1] offset[2] 
+[2025-09-28 18:05:01.911872] [I] [thread 224127] table[district] op94: record[0] txn[28147] rw[0] offset[1] 
+[2025-09-28 18:05:01.911874] [I] [thread 224127] table[district] op95: record[0] txn[28147] rw[1] offset[2] 
+[2025-09-28 18:05:01.911876] [I] [thread 224127] table[district] op96: record[0] txn[28484] rw[0] offset[1] 
+[2025-09-28 18:05:01.911877] [I] [thread 224127] table[district] op97: record[0] txn[28484] rw[1] offset[2] 
+[2025-09-28 18:05:01.911879] [I] [thread 224127] table[district] op98: record[0] txn[28765] rw[0] offset[1] 
+[2025-09-28 18:05:01.911881] [I] [thread 224127] table[district] op99: record[0] txn[28765] rw[1] offset[2] 
+[2025-09-28 18:05:01.911908] [I] [thread 224127] Initializing execution plan for GPU table customer
+[2025-09-28 18:05:01.911979] [I] [thread 224127] table[customer] num submitted ops 100000
+[2025-09-28 18:05:01.911982] [I] [thread 224127] table[customer] op0: record[15] txn[44434] rw[0] offset[3] 
+[2025-09-28 18:05:01.911985] [I] [thread 224127] table[customer] op1: record[19] txn[6796] rw[0] offset[3] 
+[2025-09-28 18:05:01.911986] [I] [thread 224127] table[customer] op2: record[75] txn[71526] rw[0] offset[3] 
+[2025-09-28 18:05:01.911988] [I] [thread 224127] table[customer] op3: record[75] txn[74079] rw[0] offset[3] 
+[2025-09-28 18:05:01.911990] [I] [thread 224127] table[customer] op4: record[79] txn[67239] rw[0] offset[3] 
+[2025-09-28 18:05:01.911992] [I] [thread 224127] table[customer] op5: record[83] txn[3210] rw[0] offset[3] 
+[2025-09-28 18:05:01.911994] [I] [thread 224127] table[customer] op6: record[113] txn[64719] rw[0] offset[3] 
+[2025-09-28 18:05:01.911995] [I] [thread 224127] table[customer] op7: record[115] txn[42682] rw[0] offset[3] 
+ the init in is 0.000410 
+[2025-09-28 18:05:01.911997] [I] [thread 224127] table[customer] op8: record[121] txn[69306] rw[0] offset[3] 
+[2025-09-28 18:05:01.911998] [I] [thread 224127] table[customer] op9: record[129] txn[37060] rw[0] offset[3] 
+[2025-09-28 18:05:01.912000] [I] [thread 224127] table[customer] op10: record[131] txn[10299] rw[0] offset[3] 
+[2025-09-28 18:05:01.912002] [I] [thread 224127] table[customer] op11: record[131] txn[23449] rw[0] offset[3] 
+[2025-09-28 18:05:01.912003] [I] [thread 224127] table[customer] op12: record[135] txn[7861] rw[0] offset[3] 
+[2025-09-28 18:05:01.912005] [I] [thread 224127] table[customer] op13: record[135] txn[57416] rw[0] offset[3] 
+[2025-09-28 18:05:01.912007] [I] [thread 224127] table[customer] op14: record[138] txn[64065] rw[0] offset[3] 
+[2025-09-28 18:05:01.912008] [I] [thread 224127] table[customer] op15: record[139] txn[88100] rw[0] offset[3] 
+[2025-09-28 18:05:01.912017] [I] [thread 224127] table[customer] op16: record[142] txn[38335] rw[0] offset[3] 
+[2025-09-28 18:05:01.912019] [I] [thread 224127] table[customer] op17: record[143] txn[41969] rw[0] offset[3] 
+[2025-09-28 18:05:01.912021] [I] [thread 224127] table[customer] op18: record[143] txn[50889] rw[0] offset[3] 
+[2025-09-28 18:05:01.912023] [I] [thread 224127] table[customer] op19: record[143] txn[94553] rw[0] offset[3] 
+[2025-09-28 18:05:01.912025] [I] [thread 224127] table[customer] op20: record[144] txn[64361] rw[0] offset[3] 
+[2025-09-28 18:05:01.912026] [I] [thread 224127] table[customer] op21: record[145] txn[20951] rw[0] offset[3] 
+[2025-09-28 18:05:01.912028] [I] [thread 224127] table[customer] op22: record[146] txn[14524] rw[0] offset[3] 
+[2025-09-28 18:05:01.912029] [I] [thread 224127] table[customer] op23: record[147] txn[12290] rw[0] offset[3] 
+[2025-09-28 18:05:01.912031] [I] [thread 224127] table[customer] op24: record[147] txn[14511] rw[0] offset[3] 
+[2025-09-28 18:05:01.912033] [I] [thread 224127] table[customer] op25: record[147] txn[24792] rw[0] offset[3] 
+[2025-09-28 18:05:01.912035] [I] [thread 224127] table[customer] op26: record[147] txn[80124] rw[0] offset[3] 
+[2025-09-28 18:05:01.912036] [I] [thread 224127] table[customer] op27: record[155] txn[83590] rw[0] offset[3] 
+[2025-09-28 18:05:01.912038] [I] [thread 224127] table[customer] op28: record[201] txn[53597] rw[0] offset[3] 
+[2025-09-28 18:05:01.912039] [I] [thread 224127] table[customer] op29: record[247] txn[40732] rw[0] offset[3] 
+[2025-09-28 18:05:01.912041] [I] [thread 224127] table[customer] op30: record[251] txn[88694] rw[0] offset[3] 
+[2025-09-28 18:05:01.912043] [I] [thread 224127] table[customer] op31: record[397] txn[48611] rw[0] offset[3] 
+[2025-09-28 18:05:01.912045] [I] [thread 224127] table[customer] op32: record[403] txn[74097] rw[0] offset[3] 
+[2025-09-28 18:05:01.912046] [I] [thread 224127] table[customer] op33: record[419] txn[96161] rw[0] offset[3] 
+[2025-09-28 18:05:01.912048] [I] [thread 224127] table[customer] op34: record[458] txn[87886] rw[0] offset[3] 
+[2025-09-28 18:05:01.912049] [I] [thread 224127] table[customer] op35: record[503] txn[21166] rw[0] offset[3] 
+[2025-09-28 18:05:01.912051] [I] [thread 224127] table[customer] op36: record[515] txn[23316] rw[0] offset[3] 
+[2025-09-28 18:05:01.912053] [I] [thread 224127] table[customer] op37: record[523] txn[32018] rw[0] offset[3] 
+[2025-09-28 18:05:01.912055] [I] [thread 224127] table[customer] op38: record[531] txn[74260] rw[0] offset[3] 
+[2025-09-28 18:05:01.912056] [I] [thread 224127] table[customer] op39: record[547] txn[63171] rw[0] offset[3] 
+[2025-09-28 18:05:01.912058] [I] [thread 224127] table[customer] op40: record[554] txn[64559] rw[0] offset[3] 
+[2025-09-28 18:05:01.912059] [I] [thread 224127] table[customer] op41: record[579] txn[20515] rw[0] offset[3] 
+[2025-09-28 18:05:01.912061] [I] [thread 224127] table[customer] op42: record[587] txn[40033] rw[0] offset[3] 
+[2025-09-28 18:05:01.912063] [I] [thread 224127] table[customer] op43: record[613] txn[29621] rw[0] offset[3] 
+[2025-09-28 18:05:01.912065] [I] [thread 224127] table[customer] op44: record[743] txn[48290] rw[0] offset[3] 
+[2025-09-28 18:05:01.912066] [I] [thread 224127] table[customer] op45: record[747] txn[33118] rw[0] offset[3] 
+[2025-09-28 18:05:01.912068] [I] [thread 224127] table[customer] op46: record[747] txn[56811] rw[0] offset[3] 
+[2025-09-28 18:05:01.912069] [I] [thread 224127] table[customer] op47: record[779] txn[74436] rw[0] offset[3] 
+[2025-09-28 18:05:01.912071] [I] [thread 224127] table[customer] op48: record[809] txn[83482] rw[0] offset[3] 
+[2025-09-28 18:05:01.912073] [I] [thread 224127] table[customer] op49: record[811] txn[25822] rw[0] offset[3] 
+[2025-09-28 18:05:01.912074] [I] [thread 224127] table[customer] op50: record[827] txn[4979] rw[0] offset[3] 
+[2025-09-28 18:05:01.912076] [I] [thread 224127] table[customer] op51: record[827] txn[70342] rw[0] offset[3] 
+[2025-09-28 18:05:01.912078] [I] [thread 224127] table[customer] op52: record[869] txn[7753] rw[0] offset[3] 
+[2025-09-28 18:05:01.912080] [I] [thread 224127] table[customer] op53: record[903] txn[38872] rw[0] offset[3] 
+[2025-09-28 18:05:01.912081] [I] [thread 224127] table[customer] op54: record[935] txn[95349] rw[0] offset[3] 
+[2025-09-28 18:05:01.912083] [I] [thread 224127] table[customer] op55: record[957] txn[44624] rw[0] offset[3] 
+[2025-09-28 18:05:01.912084] [I] [thread 224127] table[customer] op56: record[968] txn[18054] rw[0] offset[3] 
+[2025-09-28 18:05:01.912086] [I] [thread 224127] table[customer] op57: record[969] txn[8485] rw[0] offset[3] 
+[2025-09-28 18:05:01.912095] [I] [thread 224127] table[customer] op58: record[970] txn[30293] rw[0] offset[3] 
+[2025-09-28 18:05:01.912097] [I] [thread 224127] table[customer] op59: record[993] txn[40928] rw[0] offset[3] 
+[2025-09-28 18:05:01.912099] [I] [thread 224127] table[customer] op60: record[999] txn[91971] rw[0] offset[3] 
+[2025-09-28 18:05:01.912102] [I] [thread 224127] table[customer] op61: record[1001] txn[55110] rw[0] offset[3] 
+[2025-09-28 18:05:01.912104] [I] [thread 224127] table[customer] op62: record[1015] txn[19780] rw[0] offset[3] 
+ the init in is 0.000568 
+[2025-09-28 18:05:01.912106] [I] [thread 224127] table[customer] op63: record[1017] txn[56574] rw[0] offset[3] 
+[2025-09-28 18:05:01.912107] [I] [thread 224127] table[customer] op64: record[1019] txn[24588] rw[0] offset[3] 
+[2025-09-28 18:05:01.912109] [I] [thread 224127] table[customer] op65: record[1026] txn[80481] rw[0] offset[3] 
+[2025-09-28 18:05:01.912111] [I] [thread 224127] table[customer] op66: record[1034] txn[96975] rw[0] offset[3] 
+[2025-09-28 18:05:01.912113] [I] [thread 224127] table[customer] op67: record[1035] txn[93889] rw[0] offset[3] 
+[2025-09-28 18:05:01.912114] [I] [thread 224127] table[customer] op68: record[1044] txn[53277] rw[0] offset[3] 
+[2025-09-28 18:05:01.912116] [I] [thread 224127] table[customer] op69: record[1055] txn[71561] rw[0] offset[3] 
+[2025-09-28 18:05:01.912117] [I] [thread 224127] table[customer] op70: record[1059] txn[22402] rw[0] offset[3] 
+[2025-09-28 18:05:01.912119] [I] [thread 224127] table[customer] op71: record[1067] txn[29941] rw[0] offset[3] 
+[2025-09-28 18:05:01.912123] [I] [thread 224127] table[customer] op72: record[1073] txn[37125] rw[0] offset[3] 
+[2025-09-28 18:05:01.912125] [I] [thread 224127] table[customer] op73: record[1083] txn[28484] rw[0] offset[3] 
+[2025-09-28 18:05:01.912126] [I] [thread 224127] table[customer] op74: record[1090] txn[20766] rw[0] offset[3] 
+[2025-09-28 18:05:01.912128] [I] [thread 224127] table[customer] op75: record[1090] txn[74767] rw[0] offset[3] 
+[2025-09-28 18:05:01.912130] [I] [thread 224127] table[customer] op76: record[1091] txn[79596] rw[0] offset[3] 
+[2025-09-28 18:05:01.912133] [I] [thread 224127] table[customer] op77: record[1096] txn[48831] rw[0] offset[3] 
+[2025-09-28 18:05:01.912136] [I] [thread 224127] table[customer] op78: record[1097] txn[81652] rw[0] offset[3] 
+[2025-09-28 18:05:01.912137] [I] [thread 224127] table[customer] op79: record[1098] txn[4217] rw[0] offset[3] 
+[2025-09-28 18:05:01.912139] [I] [thread 224127] table[customer] op80: record[1098] txn[69286] rw[0] offset[3] 
+[2025-09-28 18:05:01.912140] [I] [thread 224127] table[customer] op81: record[1353] txn[16941] rw[0] offset[3] 
+[2025-09-28 18:05:01.912142] [I] [thread 224127] table[customer] op82: record[1459] txn[35176] rw[0] offset[3] 
+[2025-09-28 18:05:01.912144] [I] [thread 224127] table[customer] op83: record[1465] txn[62131] rw[0] offset[3] 
+[2025-09-28 18:05:01.912146] [I] [thread 224127] table[customer] op84: record[1470] txn[61117] rw[0] offset[3] 
+[2025-09-28 18:05:01.912148] [I] [thread 224127] table[customer] op85: record[1530] txn[4814] rw[0] offset[3] 
+[2025-09-28 18:05:01.912150] [I] [thread 224127] table[customer] op86: record[1530] txn[46953] rw[0] offset[3] 
+[2025-09-28 18:05:01.912152] [I] [thread 224127] table[customer] op87: record[1543] txn[96291] rw[0] offset[3] 
+[2025-09-28 18:05:01.912154] [I] [thread 224127] table[customer] op88: record[1547] txn[79635] rw[0] offset[3] 
+[2025-09-28 18:05:01.912156] [I] [thread 224127] table[customer] op89: record[1582] txn[36085] rw[0] offset[3] 
+[2025-09-28 18:05:01.912157] [I] [thread 224127] table[customer] op90: record[1591] txn[51519] rw[0] offset[3] 
+[2025-09-28 18:05:01.912159] [I] [thread 224127] table[customer] op91: record[1591] txn[98471] rw[0] offset[3] 
+[2025-09-28 18:05:01.912161] [I] [thread 224127] table[customer] op92: record[1594] txn[87334] rw[0] offset[3] 
+[2025-09-28 18:05:01.912164] [I] [thread 224127] table[customer] op93: record[1601] txn[67466] rw[0] offset[3] 
+[2025-09-28 18:05:01.912167] [I] [thread 224127] table[customer] op94: record[1605] txn[45251] rw[0] offset[3] 
+[2025-09-28 18:05:01.912169] [I] [thread 224127] table[customer] op95: record[1605] txn[96790] rw[0] offset[3] 
+[2025-09-28 18:05:01.912170] [I] [thread 224127] table[customer] op96: record[1610] txn[78668] rw[0] offset[3] 
+[2025-09-28 18:05:01.912172] [I] [thread 224127] table[customer] op97: record[1681] txn[36199] rw[0] offset[3] 
+[2025-09-28 18:05:01.912174] [I] [thread 224127] table[customer] op98: record[1722] txn[24630] rw[0] offset[3] 
+[2025-09-28 18:05:01.912176] [I] [thread 224127] table[customer] op99: record[1775] txn[61774] rw[0] offset[3] 
+[2025-09-28 18:05:01.912194] [I] [thread 224127] Initializing execution plan for GPU table history
+[2025-09-28 18:05:01.912195] [I] [thread 224127] Initializing execution plan for GPU table new_order
+[2025-09-28 18:05:01.912266] [I] [thread 224127] table[new_order] num submitted ops 100000
+[2025-09-28 18:05:01.912268] [I] [thread 224127] table[new_order] op0: record[576000] txn[0] rw[1] offset[4] 
+[2025-09-28 18:05:01.912278] [I] [thread 224127] table[new_order] op1: record[576001] txn[1] rw[1] offset[4] 
+[2025-09-28 18:05:01.912280] [I] [thread 224127] table[new_order] op2: record[576002] txn[2] rw[1] offset[4] 
+[2025-09-28 18:05:01.912282] [I] [thread 224127] table[new_order] op3: record[576003] txn[3] rw[1] offset[4] 
+[2025-09-28 18:05:01.912284] [I] [thread 224127] table[new_order] op4: record[576004] txn[4] rw[1] offset[4] 
+[2025-09-28 18:05:01.912285] [I] [thread 224127] table[new_order] op5: record[576005] txn[5] rw[1] offset[4] 
+[2025-09-28 18:05:01.912287] [I] [thread 224127] table[new_order] op6: record[576006] txn[6] rw[1] offset[4] 
+[2025-09-28 18:05:01.912288] [I] [thread 224127] table[new_order] op7: record[576007] txn[7] rw[1] offset[4] 
+[2025-09-28 18:05:01.912290] [I] [thread 224127] table[new_order] op8: record[576008] txn[8] rw[1] offset[4] 
+[2025-09-28 18:05:01.912292] [I] [thread 224127] table[new_order] op9: record[576009] txn[9] rw[1] offset[4] 
+[2025-09-28 18:05:01.912294] [I] [thread 224127] table[new_order] op10: record[576010] txn[10] rw[1] offset[4] 
+[2025-09-28 18:05:01.912295] [I] [thread 224127] table[new_order] op11: record[576011] txn[11] rw[1] offset[4] 
+[2025-09-28 18:05:01.912297] [I] [thread 224127] table[new_order] op12: record[576012] txn[12] rw[1] offset[4] 
+[2025-09-28 18:05:01.912299] [I] [thread 224127] table[new_order] op13: record[576013] txn[13] rw[1] offset[4] 
+[2025-09-28 18:05:01.912300] [I] [thread 224127] table[new_order] op14: record[576014] txn[14] rw[1] offset[4] 
+[2025-09-28 18:05:01.912309] [I] [thread 224127] table[new_order] op15: record[576015] txn[15] rw[1] offset[4] 
+[2025-09-28 18:05:01.912311] [I] [thread 224127] table[new_order] op16: record[576016] txn[16] rw[1] offset[4] 
+[2025-09-28 18:05:01.912313] [I] [thread 224127] table[new_order] op17: record[576017] txn[17] rw[1] offset[4] 
+[2025-09-28 18:05:01.912315] [I] [thread 224127] table[new_order] op18: record[576018] txn[18] rw[1] offset[4] 
+[2025-09-28 18:05:01.912317] [I] [thread 224127] table[new_order] op19: record[576019] txn[19] rw[1] offset[4] 
+[2025-09-28 18:05:01.912319] [I] [thread 224127] table[new_order] op20: record[576020] txn[20] rw[1] offset[4] 
+[2025-09-28 18:05:01.912320] [I] [thread 224127] table[new_order] op21: record[576021] txn[21] rw[1] offset[4] 
+[2025-09-28 18:05:01.912322] [I] [thread 224127] table[new_order] op22: record[576022] txn[22] rw[1] offset[4] 
+[2025-09-28 18:05:01.912324] [I] [thread 224127] table[new_order] op23: record[576023] txn[23] rw[1] offset[4] 
+[2025-09-28 18:05:01.912326] [I] [thread 224127] table[new_order] op24: record[576024] txn[24] rw[1] offset[4] 
+[2025-09-28 18:05:01.912328] [I] [thread 224127] table[new_order] op25: record[576025] txn[25] rw[1] offset[4] 
+[2025-09-28 18:05:01.912329] [I] [thread 224127] table[new_order] op26: record[576026] txn[26] rw[1] offset[4] 
+[2025-09-28 18:05:01.912331] [I] [thread 224127] table[new_order] op27: record[576027] txn[27] rw[1] offset[4] 
+[2025-09-28 18:05:01.912333] [I] [thread 224127] table[new_order] op28: record[576028] txn[28] rw[1] offset[4] 
+[2025-09-28 18:05:01.912336] [I] [thread 224127] table[new_order] op29: record[576029] txn[29] rw[1] offset[4] 
+[2025-09-28 18:05:01.912339] [I] [thread 224127] table[new_order] op30: record[576030] txn[30] rw[1] offset[4] 
+[2025-09-28 18:05:01.912340] [I] [thread 224127] table[new_order] op31: record[576031] txn[31] rw[1] offset[4] 
+[2025-09-28 18:05:01.912342] [I] [thread 224127] table[new_order] op32: record[576032] txn[32] rw[1] offset[4] 
+[2025-09-28 18:05:01.912343] [I] [thread 224127] table[new_order] op33: record[576033] txn[33] rw[1] offset[4] 
+[2025-09-28 18:05:01.912345] [I] [thread 224127] table[new_order] op34: record[576034] txn[34] rw[1] offset[4] 
+[2025-09-28 18:05:01.912347] [I] [thread 224127] table[new_order] op35: record[576035] txn[35] rw[1] offset[4] 
+[2025-09-28 18:05:01.912349] [I] [thread 224127] table[new_order] op36: record[576036] txn[36] rw[1] offset[4] 
+[2025-09-28 18:05:01.912351] [I] [thread 224127] table[new_order] op37: record[576037] txn[37] rw[1] offset[4] 
+[2025-09-28 18:05:01.912352] [I] [thread 224127] table[new_order] op38: record[576038] txn[38] rw[1] offset[4] 
+[2025-09-28 18:05:01.912354] [I] [thread 224127] table[new_order] op39: record[576039] txn[39] rw[1] offset[4] 
+[2025-09-28 18:05:01.912363] [I] [thread 224127] table[new_order] op40: record[576040] txn[40] rw[1] offset[4] 
+[2025-09-28 18:05:01.912365] [I] [thread 224127] table[new_order] op41: record[576041] txn[41] rw[1] offset[4] 
+[2025-09-28 18:05:01.912366] [I] [thread 224127] table[new_order] op42: record[576042] txn[42] rw[1] offset[4] 
+[2025-09-28 18:05:01.912369] [I] [thread 224127] table[new_order] op43: record[576043] txn[43] rw[1] offset[4] 
+[2025-09-28 18:05:01.912371] [I] [thread 224127] table[new_order] op44: record[576044] txn[44] rw[1] offset[4] 
+[2025-09-28 18:05:01.912372] [I] [thread 224127] table[new_order] op45: record[576045] txn[45] rw[1] offset[4] 
+[2025-09-28 18:05:01.912374] [I] [thread 224127] table[new_order] op46: record[576046] txn[46] rw[1] offset[4] 
+[2025-09-28 18:05:01.912376] [I] [thread 224127] table[new_order] op47: record[576047] txn[47] rw[1] offset[4] 
+[2025-09-28 18:05:01.912377] [I] [thread 224127] table[new_order] op48: record[576048] txn[48] rw[1] offset[4] 
+[2025-09-28 18:05:01.912380] [I] [thread 224127] table[new_order] op49: record[576049] txn[49] rw[1] offset[4] 
+[2025-09-28 18:05:01.912381] [I] [thread 224127] table[new_order] op50: record[576050] txn[50] rw[1] offset[4] 
+[2025-09-28 18:05:01.912383] [I] [thread 224127] table[new_order] op51: record[576051] txn[51] rw[1] offset[4] 
+[2025-09-28 18:05:01.912384] [I] [thread 224127] table[new_order] op52: record[576052] txn[52] rw[1] offset[4] 
+[2025-09-28 18:05:01.912386] [I] [thread 224127] table[new_order] op53: record[576053] txn[53] rw[1] offset[4] 
+[2025-09-28 18:05:01.912388] [I] [thread 224127] table[new_order] op54: record[576054] txn[54] rw[1] offset[4] 
+[2025-09-28 18:05:01.912390] [I] [thread 224127] table[new_order] op55: record[576055] txn[55] rw[1] offset[4] 
+[2025-09-28 18:05:01.912392] [I] [thread 224127] table[new_order] op56: record[576056] txn[56] rw[1] offset[4] 
+[2025-09-28 18:05:01.912393] [I] [thread 224127] table[new_order] op57: record[576057] txn[57] rw[1] offset[4] 
+[2025-09-28 18:05:01.912395] [I] [thread 224127] table[new_order] op58: record[576058] txn[58] rw[1] offset[4] 
+[2025-09-28 18:05:01.912396] [I] [thread 224127] table[new_order] op59: record[576059] txn[59] rw[1] offset[4] 
+[2025-09-28 18:05:01.912406] [I] [thread 224127] table[new_order] op60: record[576060] txn[60] rw[1] offset[4] 
+[2025-09-28 18:05:01.912408] [I] [thread 224127] table[new_order] op61: record[576061] txn[61] rw[1] offset[4] 
+[2025-09-28 18:05:01.912410] [I] [thread 224127] table[new_order] op62: record[576062] txn[62] rw[1] offset[4] 
+[2025-09-28 18:05:01.912412] [I] [thread 224127] table[new_order] op63: record[576063] txn[63] rw[1] offset[4] 
+[2025-09-28 18:05:01.912413] [I] [thread 224127] table[new_order] op64: record[576064] txn[64] rw[1] offset[4] 
+[2025-09-28 18:05:01.912415] [I] [thread 224127] table[new_order] op65: record[576065] txn[65] rw[1] offset[4] 
+[2025-09-28 18:05:01.912416] [I] [thread 224127] table[new_order] op66: record[576066] txn[66] rw[1] offset[4] 
+[2025-09-28 18:05:01.912418] [I] [thread 224127] table[new_order] op67: record[576067] txn[67] rw[1] offset[4] 
+[2025-09-28 18:05:01.912427] [I] [thread 224127] table[new_order] op68: record[576068] txn[68] rw[1] offset[4] 
+[2025-09-28 18:05:01.912429] [I] [thread 224127] table[new_order] op69: record[576069] txn[69] rw[1] offset[4] 
+[2025-09-28 18:05:01.912431] [I] [thread 224127] table[new_order] op70: record[576070] txn[70] rw[1] offset[4] 
+[2025-09-28 18:05:01.912434] [I] [thread 224127] table[new_order] op71: record[576071] txn[71] rw[1] offset[4] 
+[2025-09-28 18:05:01.912437] [I] [thread 224127] table[new_order] op72: record[576072] txn[72] rw[1] offset[4] 
+[2025-09-28 18:05:01.912438] [I] [thread 224127] table[new_order] op73: record[576073] txn[73] rw[1] offset[4] 
+[2025-09-28 18:05:01.912440] [I] [thread 224127] table[new_order] op74: record[576074] txn[74] rw[1] offset[4] 
+[2025-09-28 18:05:01.912442] [I] [thread 224127] table[new_order] op75: record[576075] txn[75] rw[1] offset[4] 
+[2025-09-28 18:05:01.912445] [I] [thread 224127] table[new_order] op76: record[576076] txn[76] rw[1] offset[4] 
+[2025-09-28 18:05:01.912447] [I] [thread 224127] table[new_order] op77: record[576077] txn[77] rw[1] offset[4] 
+[2025-09-28 18:05:01.912449] [I] [thread 224127] table[new_order] op78: record[576078] txn[78] rw[1] offset[4] 
+[2025-09-28 18:05:01.912451] [I] [thread 224127] table[new_order] op79: record[576079] txn[79] rw[1] offset[4] 
+[2025-09-28 18:05:01.912452] [I] [thread 224127] table[new_order] op80: record[576080] txn[80] rw[1] offset[4] 
+[2025-09-28 18:05:01.912455] [I] [thread 224127] table[new_order] op81: record[576081] txn[81] rw[1] offset[4] 
+[2025-09-28 18:05:01.912457] [I] [thread 224127] table[new_order] op82: record[576082] txn[82] rw[1] offset[4] 
+[2025-09-28 18:05:01.912459] [I] [thread 224127] table[new_order] op83: record[576083] txn[83] rw[1] offset[4] 
+[2025-09-28 18:05:01.912460] [I] [thread 224127] table[new_order] op84: record[576084] txn[84] rw[1] offset[4] 
+[2025-09-28 18:05:01.912462] [I] [thread 224127] table[new_order] op85: record[576085] txn[85] rw[1] offset[4] 
+[2025-09-28 18:05:01.912464] [I] [thread 224127] table[new_order] op86: record[576086] txn[86] rw[1] offset[4] 
+[2025-09-28 18:05:01.912465] [I] [thread 224127] table[new_order] op87: record[576087] txn[87] rw[1] offset[4] 
+[2025-09-28 18:05:01.912467] [I] [thread 224127] table[new_order] op88: record[576088] txn[88] rw[1] offset[4] 
+[2025-09-28 18:05:01.912469] [I] [thread 224127] table[new_order] op89: record[576089] txn[89] rw[1] offset[4] 
+[2025-09-28 18:05:01.912471] [I] [thread 224127] table[new_order] op90: record[576090] txn[90] rw[1] offset[4] 
+[2025-09-28 18:05:01.912473] [I] [thread 224127] table[new_order] op91: record[576091] txn[91] rw[1] offset[4] 
+[2025-09-28 18:05:01.912474] [I] [thread 224127] table[new_order] op92: record[576092] txn[92] rw[1] offset[4] 
+[2025-09-28 18:05:01.912476] [I] [thread 224127] table[new_order] op93: record[576093] txn[93] rw[1] offset[4] 
+[2025-09-28 18:05:01.912477] [I] [thread 224127] table[new_order] op94: record[576094] txn[94] rw[1] offset[4] 
+[2025-09-28 18:05:01.912479] [I] [thread 224127] table[new_order] op95: record[576095] txn[95] rw[1] offset[4] 
+[2025-09-28 18:05:01.912483] [I] [thread 224127] table[new_order] op96: record[576096] txn[96] rw[1] offset[4] 
+[2025-09-28 18:05:01.912485] [I] [thread 224127] table[new_order] op97: record[576097] txn[97] rw[1] offset[4] 
+[2025-09-28 18:05:01.912487] [I] [thread 224127] table[new_order] op98: record[576098] txn[98] rw[1] offset[4] 
+[2025-09-28 18:05:01.912488] [I] [thread 224127] table[new_order] op99: record[576099] txn[99] rw[1] offset[4] 
+[2025-09-28 18:05:01.912506] [I] [thread 224127] Initializing execution plan for GPU table order
+[2025-09-28 18:05:01.912577] [I] [thread 224127] table[order] num submitted ops 100000
+[2025-09-28 18:05:01.912579] [I] [thread 224127] table[order] op0: record[1920000] txn[0] rw[1] offset[5] 
+[2025-09-28 18:05:01.912581] [I] [thread 224127] table[order] op1: record[1920001] txn[1] rw[1] offset[5] 
+[2025-09-28 18:05:01.912583] [I] [thread 224127] table[order] op2: record[1920002] txn[2] rw[1] offset[5] 
+[2025-09-28 18:05:01.912585] [I] [thread 224127] table[order] op3: record[1920003] txn[3] rw[1] offset[5] 
+[2025-09-28 18:05:01.912586] [I] [thread 224127] table[order] op4: record[1920004] txn[4] rw[1] offset[5] 
+[2025-09-28 18:05:01.912588] [I] [thread 224127] table[order] op5: record[1920005] txn[5] rw[1] offset[5] 
+[2025-09-28 18:05:01.912590] [I] [thread 224127] table[order] op6: record[1920006] txn[6] rw[1] offset[5] 
+[2025-09-28 18:05:01.912592] [I] [thread 224127] table[order] op7: record[1920007] txn[7] rw[1] offset[5] 
+[2025-09-28 18:05:01.912594] [I] [thread 224127] table[order] op8: record[1920008] txn[8] rw[1] offset[5] 
+[2025-09-28 18:05:01.912595] [I] [thread 224127] table[order] op9: record[1920009] txn[9] rw[1] offset[5] 
+[2025-09-28 18:05:01.912597] [I] [thread 224127] table[order] op10: record[1920010] txn[10] rw[1] offset[5] 
+[2025-09-28 18:05:01.912598] [I] [thread 224127] table[order] op11: record[1920011] txn[11] rw[1] offset[5] 
+[2025-09-28 18:05:01.912600] [I] [thread 224127] table[order] op12: record[1920012] txn[12] rw[1] offset[5] 
+[2025-09-28 18:05:01.912602] [I] [thread 224127] table[order] op13: record[1920013] txn[13] rw[1] offset[5] 
+[2025-09-28 18:05:01.912604] [I] [thread 224127] table[order] op14: record[1920014] txn[14] rw[1] offset[5] 
+[2025-09-28 18:05:01.912605] [I] [thread 224127] table[order] op15: record[1920015] txn[15] rw[1] offset[5] 
+[2025-09-28 18:05:01.912607] [I] [thread 224127] table[order] op16: record[1920016] txn[16] rw[1] offset[5] 
+[2025-09-28 18:05:01.912609] [I] [thread 224127] table[order] op17: record[1920017] txn[17] rw[1] offset[5] 
+[2025-09-28 18:05:01.912618] [I] [thread 224127] table[order] op18: record[1920018] txn[18] rw[1] offset[5] 
+[2025-09-28 18:05:01.912620] [I] [thread 224127] table[order] op19: record[1920019] txn[19] rw[1] offset[5] 
+[2025-09-28 18:05:01.912622] [I] [thread 224127] table[order] op20: record[1920020] txn[20] rw[1] offset[5] 
+[2025-09-28 18:05:01.912624] [I] [thread 224127] table[order] op21: record[1920021] txn[21] rw[1] offset[5] 
+[2025-09-28 18:05:01.912627] [I] [thread 224127] table[order] op22: record[1920022] txn[22] rw[1] offset[5] 
+[2025-09-28 18:05:01.912628] [I] [thread 224127] table[order] op23: record[1920023] txn[23] rw[1] offset[5] 
+[2025-09-28 18:05:01.912630] [I] [thread 224127] table[order] op24: record[1920024] txn[24] rw[1] offset[5] 
+[2025-09-28 18:05:01.912632] [I] [thread 224127] table[order] op25: record[1920025] txn[25] rw[1] offset[5] 
+[2025-09-28 18:05:01.912635] [I] [thread 224127] table[order] op26: record[1920026] txn[26] rw[1] offset[5] 
+[2025-09-28 18:05:01.912637] [I] [thread 224127] table[order] op27: record[1920027] txn[27] rw[1] offset[5] 
+[2025-09-28 18:05:01.912639] [I] [thread 224127] table[order] op28: record[1920028] txn[28] rw[1] offset[5] 
+[2025-09-28 18:05:01.912640] [I] [thread 224127] table[order] op29: record[1920029] txn[29] rw[1] offset[5] 
+[2025-09-28 18:05:01.912642] [I] [thread 224127] table[order] op30: record[1920030] txn[30] rw[1] offset[5] 
+[2025-09-28 18:05:01.912644] [I] [thread 224127] table[order] op31: record[1920031] txn[31] rw[1] offset[5] 
+[2025-09-28 18:05:01.912648] [I] [thread 224127] table[order] op32: record[1920032] txn[32] rw[1] offset[5] 
+[2025-09-28 18:05:01.912650] [I] [thread 224127] table[order] op33: record[1920033] txn[33] rw[1] offset[5] 
+[2025-09-28 18:05:01.912651] [I] [thread 224127] table[order] op34: record[1920034] txn[34] rw[1] offset[5] 
+[2025-09-28 18:05:01.912653] [I] [thread 224127] table[order] op35: record[1920035] txn[35] rw[1] offset[5] 
+[2025-09-28 18:05:01.912655] [I] [thread 224127] table[order] op36: record[1920036] txn[36] rw[1] offset[5] 
+[2025-09-28 18:05:01.912664] [I] [thread 224127] table[order] op37: record[1920037] txn[37] rw[1] offset[5] 
+[2025-09-28 18:05:01.912666] [I] [thread 224127] table[order] op38: record[1920038] txn[38] rw[1] offset[5] 
+[2025-09-28 18:05:01.912668] [I] [thread 224127] table[order] op39: record[1920039] txn[39] rw[1] offset[5] 
+[2025-09-28 18:05:01.912670] [I] [thread 224127] table[order] op40: record[1920040] txn[40] rw[1] offset[5] 
+[2025-09-28 18:05:01.912672] [I] [thread 224127] table[order] op41: record[1920041] txn[41] rw[1] offset[5] 
+[2025-09-28 18:05:01.912674] [I] [thread 224127] table[order] op42: record[1920042] txn[42] rw[1] offset[5] 
+[2025-09-28 18:05:01.912675] [I] [thread 224127] table[order] op43: record[1920043] txn[43] rw[1] offset[5] 
+[2025-09-28 18:05:01.912677] [I] [thread 224127] table[order] op44: record[1920044] txn[44] rw[1] offset[5] 
+[2025-09-28 18:05:01.912678] [I] [thread 224127] table[order] op45: record[1920045] txn[45] rw[1] offset[5] 
+[2025-09-28 18:05:01.912682] [I] [thread 224127] table[order] op46: record[1920046] txn[46] rw[1] offset[5] 
+[2025-09-28 18:05:01.912684] [I] [thread 224127] table[order] op47: record[1920047] txn[47] rw[1] offset[5] 
+[2025-09-28 18:05:01.912685] [I] [thread 224127] table[order] op48: record[1920048] txn[48] rw[1] offset[5] 
+[2025-09-28 18:05:01.912687] [I] [thread 224127] table[order] op49: record[1920049] txn[49] rw[1] offset[5] 
+[2025-09-28 18:05:01.912688] [I] [thread 224127] table[order] op50: record[1920050] txn[50] rw[1] offset[5] 
+[2025-09-28 18:05:01.912690] [I] [thread 224127] table[order] op51: record[1920051] txn[51] rw[1] offset[5] 
+[2025-09-28 18:05:01.912692] [I] [thread 224127] table[order] op52: record[1920052] txn[52] rw[1] offset[5] 
+[2025-09-28 18:05:01.912694] [I] [thread 224127] table[order] op53: record[1920053] txn[53] rw[1] offset[5] 
+[2025-09-28 18:05:01.912695] [I] [thread 224127] table[order] op54: record[1920054] txn[54] rw[1] offset[5] 
+[2025-09-28 18:05:01.912697] [I] [thread 224127] table[order] op55: record[1920055] txn[55] rw[1] offset[5] 
+[2025-09-28 18:05:01.912699] [I] [thread 224127] table[order] op56: record[1920056] txn[56] rw[1] offset[5] 
+[2025-09-28 18:05:01.912701] [I] [thread 224127] table[order] op57: record[1920057] txn[57] rw[1] offset[5] 
+[2025-09-28 18:05:01.912704] [I] [thread 224127] table[order] op58: record[1920058] txn[58] rw[1] offset[5] 
+[2025-09-28 18:05:01.912706] [I] [thread 224127] table[order] op59: record[1920059] txn[59] rw[1] offset[5] 
+[2025-09-28 18:05:01.912708] [I] [thread 224127] table[order] op60: record[1920060] txn[60] rw[1] offset[5] 
+[2025-09-28 18:05:01.912709] [I] [thread 224127] table[order] op61: record[1920061] txn[61] rw[1] offset[5] 
+[2025-09-28 18:05:01.912711] [I] [thread 224127] table[order] op62: record[1920062] txn[62] rw[1] offset[5] 
+[2025-09-28 18:05:01.912712] [I] [thread 224127] table[order] op63: record[1920063] txn[63] rw[1] offset[5] 
+[2025-09-28 18:05:01.912714] [I] [thread 224127] table[order] op64: record[1920064] txn[64] rw[1] offset[5] 
+[2025-09-28 18:05:01.912716] [I] [thread 224127] table[order] op65: record[1920065] txn[65] rw[1] offset[5] 
+[2025-09-28 18:05:01.912718] [I] [thread 224127] table[order] op66: record[1920066] txn[66] rw[1] offset[5] 
+[2025-09-28 18:05:01.912719] [I] [thread 224127] table[order] op67: record[1920067] txn[67] rw[1] offset[5] 
+[2025-09-28 18:05:01.912721] [I] [thread 224127] table[order] op68: record[1920068] txn[68] rw[1] offset[5] 
+[2025-09-28 18:05:01.912723] [I] [thread 224127] table[order] op69: record[1920069] txn[69] rw[1] offset[5] 
+[2025-09-28 18:05:01.912725] [I] [thread 224127] table[order] op70: record[1920070] txn[70] rw[1] offset[5] 
+[2025-09-28 18:05:01.912727] [I] [thread 224127] table[order] op71: record[1920071] txn[71] rw[1] offset[5] 
+[2025-09-28 18:05:01.912729] [I] [thread 224127] table[order] op72: record[1920072] txn[72] rw[1] offset[5] 
+[2025-09-28 18:05:01.912730] [I] [thread 224127] table[order] op73: record[1920073] txn[73] rw[1] offset[5] 
+[2025-09-28 18:05:01.912732] [I] [thread 224127] table[order] op74: record[1920074] txn[74] rw[1] offset[5] 
+[2025-09-28 18:05:01.912734] [I] [thread 224127] table[order] op75: record[1920075] txn[75] rw[1] offset[5] 
+[2025-09-28 18:05:01.912738] [I] [thread 224127] table[order] op76: record[1920076] txn[76] rw[1] offset[5] 
+[2025-09-28 18:05:01.912740] [I] [thread 224127] table[order] op77: record[1920077] txn[77] rw[1] offset[5] 
+[2025-09-28 18:05:01.912741] [I] [thread 224127] table[order] op78: record[1920078] txn[78] rw[1] offset[5] 
+[2025-09-28 18:05:01.912743] [I] [thread 224127] table[order] op79: record[1920079] txn[79] rw[1] offset[5] 
+[2025-09-28 18:05:01.912745] [I] [thread 224127] table[order] op80: record[1920080] txn[80] rw[1] offset[5] 
+[2025-09-28 18:05:01.912748] [I] [thread 224127] table[order] op81: record[1920081] txn[81] rw[1] offset[5] 
+[2025-09-28 18:05:01.912750] [I] [thread 224127] table[order] op82: record[1920082] txn[82] rw[1] offset[5] 
+[2025-09-28 18:05:01.912752] [I] [thread 224127] table[order] op83: record[1920083] txn[83] rw[1] offset[5] 
+[2025-09-28 18:05:01.912753] [I] [thread 224127] table[order] op84: record[1920084] txn[84] rw[1] offset[5] 
+[2025-09-28 18:05:01.912755] [I] [thread 224127] table[order] op85: record[1920085] txn[85] rw[1] offset[5] 
+[2025-09-28 18:05:01.912759] [I] [thread 224127] table[order] op86: record[1920086] txn[86] rw[1] offset[5] 
+[2025-09-28 18:05:01.912761] [I] [thread 224127] table[order] op87: record[1920087] txn[87] rw[1] offset[5] 
+[2025-09-28 18:05:01.912762] [I] [thread 224127] table[order] op88: record[1920088] txn[88] rw[1] offset[5] 
+[2025-09-28 18:05:01.912764] [I] [thread 224127] table[order] op89: record[1920089] txn[89] rw[1] offset[5] 
+[2025-09-28 18:05:01.912766] [I] [thread 224127] table[order] op90: record[1920090] txn[90] rw[1] offset[5] 
+[2025-09-28 18:05:01.912775] [I] [thread 224127] table[order] op91: record[1920091] txn[91] rw[1] offset[5] 
+[2025-09-28 18:05:01.912777] [I] [thread 224127] table[order] op92: record[1920092] txn[92] rw[1] offset[5] 
+[2025-09-28 18:05:01.912779] [I] [thread 224127] table[order] op93: record[1920093] txn[93] rw[1] offset[5] 
+[2025-09-28 18:05:01.912787] [I] [thread 224127] table[order] op94: record[1920094] txn[94] rw[1] offset[5] 
+[2025-09-28 18:05:01.912789] [I] [thread 224127] table[order] op95: record[1920095] txn[95] rw[1] offset[5] 
+[2025-09-28 18:05:01.912791] [I] [thread 224127] table[order] op96: record[1920096] txn[96] rw[1] offset[5] 
+[2025-09-28 18:05:01.912794] [I] [thread 224127] table[order] op97: record[1920097] txn[97] rw[1] offset[5] 
+[2025-09-28 18:05:01.912797] [I] [thread 224127] table[order] op98: record[1920098] txn[98] rw[1] offset[5] 
+[2025-09-28 18:05:01.912798] [I] [thread 224127] table[order] op99: record[1920099] txn[99] rw[1] offset[5] 
+[2025-09-28 18:05:01.912815] [I] [thread 224127] Initializing execution plan for GPU table order_line
+[2025-09-28 18:05:01.912991] [I] [thread 224127] table[order_line] num submitted ops 999843
+[2025-09-28 18:05:01.912993] [I] [thread 224127] table[order_line] op0: record[28800000] txn[0] rw[1] offset[9] 
+[2025-09-28 18:05:01.912994] [I] [thread 224127] table[order_line] op1: record[28800001] txn[0] rw[1] offset[13] 
+[2025-09-28 18:05:01.912996] [I] [thread 224127] table[order_line] op2: record[28800002] txn[0] rw[1] offset[17] 
+[2025-09-28 18:05:01.912998] [I] [thread 224127] table[order_line] op3: record[28800003] txn[0] rw[1] offset[21] 
+[2025-09-28 18:05:01.913000] [I] [thread 224127] table[order_line] op4: record[28800004] txn[0] rw[1] offset[25] 
+[2025-09-28 18:05:01.913002] [I] [thread 224127] table[order_line] op5: record[28800005] txn[0] rw[1] offset[29] 
+[2025-09-28 18:05:01.913003] [I] [thread 224127] table[order_line] op6: record[28800006] txn[0] rw[1] offset[33] 
+[2025-09-28 18:05:01.913005] [I] [thread 224127] table[order_line] op7: record[28800007] txn[0] rw[1] offset[37] 
+[2025-09-28 18:05:01.913007] [I] [thread 224127] table[order_line] op8: record[28800008] txn[0] rw[1] offset[41] 
+[2025-09-28 18:05:01.913009] [I] [thread 224127] table[order_line] op9: record[28800009] txn[0] rw[1] offset[45] 
+[2025-09-28 18:05:01.913011] [I] [thread 224127] table[order_line] op10: record[28800010] txn[0] rw[1] offset[49] 
+[2025-09-28 18:05:01.913012] [I] [thread 224127] table[order_line] op11: record[28800011] txn[0] rw[1] offset[53] 
+[2025-09-28 18:05:01.913014] [I] [thread 224127] table[order_line] op12: record[28800012] txn[1] rw[1] offset[9] 
+[2025-09-28 18:05:01.913015] [I] [thread 224127] table[order_line] op13: record[28800013] txn[1] rw[1] offset[13] 
+[2025-09-28 18:05:01.913017] [I] [thread 224127] table[order_line] op14: record[28800014] txn[1] rw[1] offset[17] 
+[2025-09-28 18:05:01.913019] [I] [thread 224127] table[order_line] op15: record[28800015] txn[1] rw[1] offset[21] 
+[2025-09-28 18:05:01.913021] [I] [thread 224127] table[order_line] op16: record[28800016] txn[1] rw[1] offset[25] 
+[2025-09-28 18:05:01.913023] [I] [thread 224127] table[order_line] op17: record[28800017] txn[1] rw[1] offset[29] 
+[2025-09-28 18:05:01.913024] [I] [thread 224127] table[order_line] op18: record[28800018] txn[1] rw[1] offset[33] 
+[2025-09-28 18:05:01.913026] [I] [thread 224127] table[order_line] op19: record[28800019] txn[1] rw[1] offset[37] 
+[2025-09-28 18:05:01.913028] [I] [thread 224127] table[order_line] op20: record[28800020] txn[1] rw[1] offset[41] 
+[2025-09-28 18:05:01.913030] [I] [thread 224127] table[order_line] op21: record[28800021] txn[1] rw[1] offset[45] 
+[2025-09-28 18:05:01.913031] [I] [thread 224127] table[order_line] op22: record[28800022] txn[1] rw[1] offset[49] 
+[2025-09-28 18:05:01.913033] [I] [thread 224127] table[order_line] op23: record[28800023] txn[1] rw[1] offset[53] 
+[2025-09-28 18:05:01.913035] [I] [thread 224127] table[order_line] op24: record[28800024] txn[1] rw[1] offset[57] 
+[2025-09-28 18:05:01.913036] [I] [thread 224127] table[order_line] op25: record[28800025] txn[2] rw[1] offset[9] 
+[2025-09-28 18:05:01.913040] [I] [thread 224127] table[order_line] op26: record[28800026] txn[2] rw[1] offset[13] 
+[2025-09-28 18:05:01.913042] [I] [thread 224127] table[order_line] op27: record[28800027] txn[2] rw[1] offset[17] 
+[2025-09-28 18:05:01.913044] [I] [thread 224127] table[order_line] op28: record[28800028] txn[2] rw[1] offset[21] 
+[2025-09-28 18:05:01.913046] [I] [thread 224127] table[order_line] op29: record[28800029] txn[2] rw[1] offset[25] 
+[2025-09-28 18:05:01.913047] [I] [thread 224127] table[order_line] op30: record[28800030] txn[2] rw[1] offset[29] 
+[2025-09-28 18:05:01.913051] [I] [thread 224127] table[order_line] op31: record[28800031] txn[2] rw[1] offset[33] 
+[2025-09-28 18:05:01.913053] [I] [thread 224127] table[order_line] op32: record[28800032] txn[2] rw[1] offset[37] 
+[2025-09-28 18:05:01.913055] [I] [thread 224127] table[order_line] op33: record[28800033] txn[2] rw[1] offset[41] 
+[2025-09-28 18:05:01.913056] [I] [thread 224127] table[order_line] op34: record[28800034] txn[2] rw[1] offset[45] 
+[2025-09-28 18:05:01.913058] [I] [thread 224127] table[order_line] op35: record[28800035] txn[3] rw[1] offset[9] 
+[2025-09-28 18:05:01.913068] [I] [thread 224127] table[order_line] op36: record[28800036] txn[3] rw[1] offset[13] 
+[2025-09-28 18:05:01.913070] [I] [thread 224127] table[order_line] op37: record[28800037] txn[3] rw[1] offset[17] 
+[2025-09-28 18:05:01.913079] [I] [thread 224127] table[order_line] op38: record[28800038] txn[3] rw[1] offset[21] 
+[2025-09-28 18:05:01.913081] [I] [thread 224127] table[order_line] op39: record[28800039] txn[3] rw[1] offset[25] 
+[2025-09-28 18:05:01.913082] [I] [thread 224127] table[order_line] op40: record[28800040] txn[3] rw[1] offset[29] 
+[2025-09-28 18:05:01.913084] [I] [thread 224127] table[order_line] op41: record[28800041] txn[3] rw[1] offset[33] 
+[2025-09-28 18:05:01.913086] [I] [thread 224127] table[order_line] op42: record[28800042] txn[3] rw[1] offset[37] 
+[2025-09-28 18:05:01.913088] [I] [thread 224127] table[order_line] op43: record[28800043] txn[3] rw[1] offset[41] 
+[2025-09-28 18:05:01.913089] [I] [thread 224127] table[order_line] op44: record[28800044] txn[3] rw[1] offset[45] 
+[2025-09-28 18:05:01.913091] [I] [thread 224127] table[order_line] op45: record[28800045] txn[4] rw[1] offset[9] 
+[2025-09-28 18:05:01.913092] [I] [thread 224127] table[order_line] op46: record[28800046] txn[4] rw[1] offset[13] 
+[2025-09-28 18:05:01.913102] [I] [thread 224127] table[order_line] op47: record[28800047] txn[4] rw[1] offset[17] 
+[2025-09-28 18:05:01.913104] [I] [thread 224127] table[order_line] op48: record[28800048] txn[4] rw[1] offset[21] 
+[2025-09-28 18:05:01.913105] [I] [thread 224127] table[order_line] op49: record[28800049] txn[4] rw[1] offset[25] 
+[2025-09-28 18:05:01.913108] [I] [thread 224127] table[order_line] op50: record[28800050] txn[4] rw[1] offset[29] 
+[2025-09-28 18:05:01.913110] [I] [thread 224127] table[order_line] op51: record[28800051] txn[4] rw[1] offset[33] 
+[2025-09-28 18:05:01.913111] [I] [thread 224127] table[order_line] op52: record[28800052] txn[4] rw[1] offset[37] 
+[2025-09-28 18:05:01.913113] [I] [thread 224127] table[order_line] op53: record[28800053] txn[4] rw[1] offset[41] 
+[2025-09-28 18:05:01.913115] [I] [thread 224127] table[order_line] op54: record[28800054] txn[4] rw[1] offset[45] 
+[2025-09-28 18:05:01.913117] [I] [thread 224127] table[order_line] op55: record[28800055] txn[5] rw[1] offset[9] 
+[2025-09-28 18:05:01.913119] [I] [thread 224127] table[order_line] op56: record[28800056] txn[5] rw[1] offset[13] 
+[2025-09-28 18:05:01.913120] [I] [thread 224127] table[order_line] op57: record[28800057] txn[5] rw[1] offset[17] 
+[2025-09-28 18:05:01.913122] [I] [thread 224127] table[order_line] op58: record[28800058] txn[5] rw[1] offset[21] 
+[2025-09-28 18:05:01.913123] [I] [thread 224127] table[order_line] op59: record[28800059] txn[5] rw[1] offset[25] 
+[2025-09-28 18:05:01.913125] [I] [thread 224127] table[order_line] op60: record[28800060] txn[5] rw[1] offset[29] 
+[2025-09-28 18:05:01.913127] [I] [thread 224127] table[order_line] op61: record[28800061] txn[5] rw[1] offset[33] 
+[2025-09-28 18:05:01.913129] [I] [thread 224127] table[order_line] op62: record[28800062] txn[5] rw[1] offset[37] 
+[2025-09-28 18:05:01.913131] [I] [thread 224127] table[order_line] op63: record[28800063] txn[5] rw[1] offset[41] 
+[2025-09-28 18:05:01.913132] [I] [thread 224127] table[order_line] op64: record[28800064] txn[6] rw[1] offset[9] 
+[2025-09-28 18:05:01.913134] [I] [thread 224127] table[order_line] op65: record[28800065] txn[6] rw[1] offset[13] 
+[2025-09-28 18:05:01.913137] [I] [thread 224127] table[order_line] op66: record[28800066] txn[6] rw[1] offset[17] 
+[2025-09-28 18:05:01.913140] [I] [thread 224127] table[order_line] op67: record[28800067] txn[6] rw[1] offset[21] 
+[2025-09-28 18:05:01.913141] [I] [thread 224127] table[order_line] op68: record[28800068] txn[6] rw[1] offset[25] 
+[2025-09-28 18:05:01.913143] [I] [thread 224127] table[order_line] op69: record[28800069] txn[6] rw[1] offset[29] 
+[2025-09-28 18:05:01.913144] [I] [thread 224127] table[order_line] op70: record[28800070] txn[6] rw[1] offset[33] 
+[2025-09-28 18:05:01.913154] [I] [thread 224127] table[order_line] op71: record[28800071] txn[6] rw[1] offset[37] 
+[2025-09-28 18:05:01.913155] [I] [thread 224127] table[order_line] op72: record[28800072] txn[6] rw[1] offset[41] 
+[2025-09-28 18:05:01.913157] [I] [thread 224127] table[order_line] op73: record[28800073] txn[6] rw[1] offset[45] 
+[2025-09-28 18:05:01.913161] [I] [thread 224127] table[order_line] op74: record[28800074] txn[6] rw[1] offset[49] 
+[2025-09-28 18:05:01.913163] [I] [thread 224127] table[order_line] op75: record[28800075] txn[6] rw[1] offset[53] 
+[2025-09-28 18:05:01.913165] [I] [thread 224127] table[order_line] op76: record[28800076] txn[7] rw[1] offset[9] 
+[2025-09-28 18:05:01.913167] [I] [thread 224127] table[order_line] op77: record[28800077] txn[7] rw[1] offset[13] 
+[2025-09-28 18:05:01.913168] [I] [thread 224127] table[order_line] op78: record[28800078] txn[7] rw[1] offset[17] 
+[2025-09-28 18:05:01.913172] [I] [thread 224127] table[order_line] op79: record[28800079] txn[7] rw[1] offset[21] 
+[2025-09-28 18:05:01.913174] [I] [thread 224127] table[order_line] op80: record[28800080] txn[7] rw[1] offset[25] 
+[2025-09-28 18:05:01.913176] [I] [thread 224127] table[order_line] op81: record[28800081] txn[7] rw[1] offset[29] 
+[2025-09-28 18:05:01.913177] [I] [thread 224127] table[order_line] op82: record[28800082] txn[7] rw[1] offset[33] 
+[2025-09-28 18:05:01.913179] [I] [thread 224127] table[order_line] op83: record[28800083] txn[7] rw[1] offset[37] 
+[2025-09-28 18:05:01.913181] [I] [thread 224127] table[order_line] op84: record[28800084] txn[7] rw[1] offset[41] 
+[2025-09-28 18:05:01.913183] [I] [thread 224127] table[order_line] op85: record[28800085] txn[7] rw[1] offset[45] 
+[2025-09-28 18:05:01.913185] [I] [thread 224127] table[order_line] op86: record[28800086] txn[7] rw[1] offset[49] 
+[2025-09-28 18:05:01.913186] [I] [thread 224127] table[order_line] op87: record[28800087] txn[7] rw[1] offset[53] 
+[2025-09-28 18:05:01.913188] [I] [thread 224127] table[order_line] op88: record[28800088] txn[7] rw[1] offset[57] 
+[2025-09-28 18:05:01.913190] [I] [thread 224127] table[order_line] op89: record[28800089] txn[7] rw[1] offset[61] 
+[2025-09-28 18:05:01.913191] [I] [thread 224127] table[order_line] op90: record[28800090] txn[7] rw[1] offset[65] 
+[2025-09-28 18:05:01.913200] [I] [thread 224127] table[order_line] op91: record[28800091] txn[8] rw[1] offset[9] 
+[2025-09-28 18:05:01.913202] [I] [thread 224127] table[order_line] op92: record[28800092] txn[8] rw[1] offset[13] 
+[2025-09-28 18:05:01.913204] [I] [thread 224127] table[order_line] op93: record[28800093] txn[8] rw[1] offset[17] 
+[2025-09-28 18:05:01.913207] [I] [thread 224127] table[order_line] op94: record[28800094] txn[8] rw[1] offset[21] 
+[2025-09-28 18:05:01.913209] [I] [thread 224127] table[order_line] op95: record[28800095] txn[8] rw[1] offset[25] 
+[2025-09-28 18:05:01.913211] [I] [thread 224127] table[order_line] op96: record[28800096] txn[8] rw[1] offset[29] 
+[2025-09-28 18:05:01.913213] [I] [thread 224127] table[order_line] op97: record[28800097] txn[8] rw[1] offset[33] 
+[2025-09-28 18:05:01.913214] [I] [thread 224127] table[order_line] op98: record[28800098] txn[8] rw[1] offset[37] 
+[2025-09-28 18:05:01.913216] [I] [thread 224127] table[order_line] op99: record[28800099] txn[8] rw[1] offset[41] 
+[2025-09-28 18:05:01.913243] [I] [thread 224127] Initializing execution plan for GPU table item
+[2025-09-28 18:05:01.913422] [I] [thread 224127] table[item] num submitted ops 999843
+[2025-09-28 18:05:01.913425] [I] [thread 224127] table[item] op0: record[1] txn[91205] rw[0] offset[26] 
+[2025-09-28 18:05:01.913427] [I] [thread 224127] table[item] op1: record[10] txn[20417] rw[0] offset[38] 
+[2025-09-28 18:05:01.913429] [I] [thread 224127] table[item] op2: record[24] txn[6698] rw[0] offset[58] 
+[2025-09-28 18:05:01.913430] [I] [thread 224127] table[item] op3: record[25] txn[31783] rw[0] offset[30] 
+[2025-09-28 18:05:01.913432] [I] [thread 224127] table[item] op4: record[26] txn[29224] rw[0] offset[10] 
+[2025-09-28 18:05:01.913434] [I] [thread 224127] table[item] op5: record[27] txn[17787] rw[0] offset[10] 
+[2025-09-28 18:05:01.913436] [I] [thread 224127] table[item] op6: record[27] txn[28710] rw[0] offset[26] 
+[2025-09-28 18:05:01.913438] [I] [thread 224127] table[item] op7: record[32] txn[12867] rw[0] offset[26] 
+[2025-09-28 18:05:01.913439] [I] [thread 224127] table[item] op8: record[35] txn[51598] rw[0] offset[34] 
+[2025-09-28 18:05:01.913441] [I] [thread 224127] table[item] op9: record[39] txn[30325] rw[0] offset[22] 
+[2025-09-28 18:05:01.913443] [I] [thread 224127] table[item] op10: record[39] txn[76491] rw[0] offset[18] 
+[2025-09-28 18:05:01.913452] [I] [thread 224127] table[item] op11: record[41] txn[30434] rw[0] offset[38] 
+[2025-09-28 18:05:01.913454] [I] [thread 224127] table[item] op12: record[42] txn[15576] rw[0] offset[22] 
+[2025-09-28 18:05:01.913456] [I] [thread 224127] table[item] op13: record[42] txn[33251] rw[0] offset[22] 
+[2025-09-28 18:05:01.913458] [I] [thread 224127] table[item] op14: record[43] txn[5230] rw[0] offset[38] 
+[2025-09-28 18:05:01.913460] [I] [thread 224127] table[item] op15: record[43] txn[11196] rw[0] offset[14] 
+[2025-09-28 18:05:01.913461] [I] [thread 224127] table[item] op16: record[43] txn[13637] rw[0] offset[34] 
+[2025-09-28 18:05:01.913463] [I] [thread 224127] table[item] op17: record[43] txn[58268] rw[0] offset[6] 
+[2025-09-28 18:05:01.913464] [I] [thread 224127] table[item] op18: record[49] txn[17724] rw[0] offset[10] 
+[2025-09-28 18:05:01.913468] [I] [thread 224127] table[item] op19: record[64] txn[76129] rw[0] offset[30] 
+[2025-09-28 18:05:01.913470] [I] [thread 224127] table[item] op20: record[67] txn[29566] rw[0] offset[10] 
+[2025-09-28 18:05:01.913472] [I] [thread 224127] table[item] op21: record[69] txn[44831] rw[0] offset[34] 
+[2025-09-28 18:05:01.913474] [I] [thread 224127] table[item] op22: record[72] txn[93663] rw[0] offset[6] 
+[2025-09-28 18:05:01.913475] [I] [thread 224127] table[item] op23: record[74] txn[51029] rw[0] offset[10] 
+[2025-09-28 18:05:01.913477] [I] [thread 224127] table[item] op24: record[75] txn[28993] rw[0] offset[30] 
+[2025-09-28 18:05:01.913479] [I] [thread 224127] table[item] op25: record[75] txn[82122] rw[0] offset[50] 
+[2025-09-28 18:05:01.913481] [I] [thread 224127] table[item] op26: record[75] txn[86882] rw[0] offset[26] 
+[2025-09-28 18:05:01.913482] [I] [thread 224127] table[item] op27: record[79] txn[8612] rw[0] offset[54] 
+[2025-09-28 18:05:01.913484] [I] [thread 224127] table[item] op28: record[82] txn[65034] rw[0] offset[42] 
+[2025-09-28 18:05:01.913485] [I] [thread 224127] table[item] op29: record[83] txn[14387] rw[0] offset[34] 
+[2025-09-28 18:05:01.913489] [I] [thread 224127] table[item] op30: record[83] txn[32700] rw[0] offset[14] 
+[2025-09-28 18:05:01.913492] [I] [thread 224127] table[item] op31: record[83] txn[62549] rw[0] offset[54] 
+[2025-09-28 18:05:01.913493] [I] [thread 224127] table[item] op32: record[84] txn[61346] rw[0] offset[42] 
+[2025-09-28 18:05:01.913495] [I] [thread 224127] table[item] op33: record[86] txn[13218] rw[0] offset[22] 
+[2025-09-28 18:05:01.913496] [I] [thread 224127] table[item] op34: record[89] txn[1864] rw[0] offset[46] 
+[2025-09-28 18:05:01.913500] [I] [thread 224127] table[item] op35: record[90] txn[13112] rw[0] offset[30] 
+[2025-09-28 18:05:01.913502] [I] [thread 224127] table[item] op36: record[90] txn[24496] rw[0] offset[18] 
+[2025-09-28 18:05:01.913504] [I] [thread 224127] table[item] op37: record[91] txn[66728] rw[0] offset[22] 
+[2025-09-28 18:05:01.913506] [I] [thread 224127] table[item] op38: record[96] txn[50145] rw[0] offset[34] 
+[2025-09-28 18:05:01.913508] [I] [thread 224127] table[item] op39: record[97] txn[86781] rw[0] offset[30] 
+[2025-09-28 18:05:01.913511] [I] [thread 224127] table[item] op40: record[98] txn[18984] rw[0] offset[6] 
+[2025-09-28 18:05:01.913513] [I] [thread 224127] table[item] op41: record[98] txn[74278] rw[0] offset[22] 
+[2025-09-28 18:05:01.913515] [I] [thread 224127] table[item] op42: record[99] txn[33338] rw[0] offset[22] 
+[2025-09-28 18:05:01.913517] [I] [thread 224127] table[item] op43: record[99] txn[45331] rw[0] offset[38] 
+[2025-09-28 18:05:01.913518] [I] [thread 224127] table[item] op44: record[99] txn[74419] rw[0] offset[10] 
+[2025-09-28 18:05:01.913520] [I] [thread 224127] table[item] op45: record[99] txn[92325] rw[0] offset[54] 
+[2025-09-28 18:05:01.913524] [I] [thread 224127] table[item] op46: record[101] txn[23756] rw[0] offset[50] 
+[2025-09-28 18:05:01.913526] [I] [thread 224127] table[item] op47: record[101] txn[38594] rw[0] offset[26] 
+[2025-09-28 18:05:01.913528] [I] [thread 224127] table[item] op48: record[101] txn[79897] rw[0] offset[54] 
+[2025-09-28 18:05:01.913529] [I] [thread 224127] table[item] op49: record[101] txn[83406] rw[0] offset[18] 
+[2025-09-28 18:05:01.913531] [I] [thread 224127] table[item] op50: record[102] txn[54767] rw[0] offset[30] 
+[2025-09-28 18:05:01.913533] [I] [thread 224127] table[item] op51: record[102] txn[83163] rw[0] offset[22] 
+[2025-09-28 18:05:01.913535] [I] [thread 224127] table[item] op52: record[102] txn[97179] rw[0] offset[6] 
+[2025-09-28 18:05:01.913536] [I] [thread 224127] table[item] op53: record[103] txn[3746] rw[0] offset[34] 
+[2025-09-28 18:05:01.913538] [I] [thread 224127] table[item] op54: record[103] txn[80752] rw[0] offset[18] 
+[2025-09-28 18:05:01.913540] [I] [thread 224127] table[item] op55: record[103] txn[94085] rw[0] offset[46] 
+[2025-09-28 18:05:01.913541] [I] [thread 224127] table[item] op56: record[105] txn[9177] rw[0] offset[26] 
+[2025-09-28 18:05:01.913550] [I] [thread 224127] table[item] op57: record[106] txn[95] rw[0] offset[34] 
+[2025-09-28 18:05:01.913552] [I] [thread 224127] table[item] op58: record[106] txn[17850] rw[0] offset[26] 
+[2025-09-28 18:05:01.913554] [I] [thread 224127] table[item] op59: record[106] txn[54708] rw[0] offset[30] 
+[2025-09-28 18:05:01.913556] [I] [thread 224127] table[item] op60: record[106] txn[59604] rw[0] offset[22] 
+[2025-09-28 18:05:01.913558] [I] [thread 224127] table[item] op61: record[106] txn[96115] rw[0] offset[34] 
+[2025-09-28 18:05:01.913559] [I] [thread 224127] table[item] op62: record[106] txn[96405] rw[0] offset[46] 
+[2025-09-28 18:05:01.913561] [I] [thread 224127] table[item] op63: record[106] txn[96604] rw[0] offset[22] 
+[2025-09-28 18:05:01.913562] [I] [thread 224127] table[item] op64: record[107] txn[12153] rw[0] offset[6] 
+[2025-09-28 18:05:01.913564] [I] [thread 224127] table[item] op65: record[107] txn[24393] rw[0] offset[54] 
+[2025-09-28 18:05:01.913566] [I] [thread 224127] table[item] op66: record[107] txn[26686] rw[0] offset[50] 
+[2025-09-28 18:05:01.913568] [I] [thread 224127] table[item] op67: record[107] txn[28880] rw[0] offset[46] 
+[2025-09-28 18:05:01.913569] [I] [thread 224127] table[item] op68: record[107] txn[31380] rw[0] offset[50] 
+[2025-09-28 18:05:01.913571] [I] [thread 224127] table[item] op69: record[107] txn[37875] rw[0] offset[26] 
+[2025-09-28 18:05:01.913573] [I] [thread 224127] table[item] op70: record[107] txn[47274] rw[0] offset[30] 
+[2025-09-28 18:05:01.913582] [I] [thread 224127] table[item] op71: record[107] txn[54722] rw[0] offset[38] 
+[2025-09-28 18:05:01.913584] [I] [thread 224127] table[item] op72: record[107] txn[86910] rw[0] offset[46] 
+[2025-09-28 18:05:01.913585] [I] [thread 224127] table[item] op73: record[107] txn[95529] rw[0] offset[34] 
+[2025-09-28 18:05:01.913589] [I] [thread 224127] table[item] op74: record[118] txn[40627] rw[0] offset[6] 
+[2025-09-28 18:05:01.913591] [I] [thread 224127] table[item] op75: record[127] txn[51051] rw[0] offset[26] 
+[2025-09-28 18:05:01.913593] [I] [thread 224127] table[item] op76: record[134] txn[72306] rw[0] offset[22] 
+[2025-09-28 18:05:01.913594] [I] [thread 224127] table[item] op77: record[135] txn[56713] rw[0] offset[18] 
+[2025-09-28 18:05:01.913596] [I] [thread 224127] table[item] op78: record[135] txn[84902] rw[0] offset[34] 
+[2025-09-28 18:05:01.913600] [I] [thread 224127] table[item] op79: record[136] txn[68083] rw[0] offset[58] 
+[2025-09-28 18:05:01.913602] [I] [thread 224127] table[item] op80: record[137] txn[14242] rw[0] offset[42] 
+[2025-09-28 18:05:01.913603] [I] [thread 224127] table[item] op81: record[137] txn[26841] rw[0] offset[42] 
+[2025-09-28 18:05:01.913605] [I] [thread 224127] table[item] op82: record[137] txn[71190] rw[0] offset[26] 
+[2025-09-28 18:05:01.913607] [I] [thread 224127] table[item] op83: record[138] txn[13205] rw[0] offset[18] 
+[2025-09-28 18:05:01.913608] [I] [thread 224127] table[item] op84: record[139] txn[74332] rw[0] offset[50] 
+[2025-09-28 18:05:01.913611] [I] [thread 224127] table[item] op85: record[139] txn[80660] rw[0] offset[14] 
+[2025-09-28 18:05:01.913612] [I] [thread 224127] table[item] op86: record[147] txn[88642] rw[0] offset[6] 
+[2025-09-28 18:05:01.913614] [I] [thread 224127] table[item] op87: record[151] txn[64588] rw[0] offset[42] 
+[2025-09-28 18:05:01.913615] [I] [thread 224127] table[item] op88: record[152] txn[76065] rw[0] offset[54] 
+[2025-09-28 18:05:01.913617] [I] [thread 224127] table[item] op89: record[153] txn[36273] rw[0] offset[18] 
+[2025-09-28 18:05:01.913621] [I] [thread 224127] table[item] op90: record[153] txn[59869] rw[0] offset[42] 
+[2025-09-28 18:05:01.913623] [I] [thread 224127] table[item] op91: record[154] txn[1680] rw[0] offset[26] 
+[2025-09-28 18:05:01.913624] [I] [thread 224127] table[item] op92: record[155] txn[73793] rw[0] offset[38] 
+[2025-09-28 18:05:01.913626] [I] [thread 224127] table[item] op93: record[155] txn[98999] rw[0] offset[14] 
+[2025-09-28 18:05:01.913627] [I] [thread 224127] table[item] op94: record[157] txn[73876] rw[0] offset[18] 
+[2025-09-28 18:05:01.913629] [I] [thread 224127] table[item] op95: record[159] txn[15775] rw[0] offset[18] 
+[2025-09-28 18:05:01.913631] [I] [thread 224127] table[item] op96: record[159] txn[44867] rw[0] offset[30] 
+[2025-09-28 18:05:01.913633] [I] [thread 224127] table[item] op97: record[160] txn[50413] rw[0] offset[6] 
+[2025-09-28 18:05:01.913634] [I] [thread 224127] table[item] op98: record[161] txn[62776] rw[0] offset[58] 
+[2025-09-28 18:05:01.913636] [I] [thread 224127] table[item] op99: record[162] txn[20073] rw[0] offset[26] 
+[2025-09-28 18:05:01.913654] [I] [thread 224127] Initializing execution plan for GPU table stock
+[2025-09-28 18:05:01.913977] [I] [thread 224127] table[stock] num submitted ops 1999686
+[2025-09-28 18:05:01.913980] [I] [thread 224127] table[stock] op0: record[75] txn[82122] rw[0] offset[51] 
+[2025-09-28 18:05:01.913981] [I] [thread 224127] table[stock] op1: record[75] txn[82122] rw[1] offset[52] 
+[2025-09-28 18:05:01.913983] [I] [thread 224127] table[stock] op2: record[99] txn[45331] rw[0] offset[39] 
+[2025-09-28 18:05:01.913985] [I] [thread 224127] table[stock] op3: record[99] txn[45331] rw[1] offset[40] 
+[2025-09-28 18:05:01.913987] [I] [thread 224127] table[stock] op4: record[106] txn[96115] rw[0] offset[35] 
+[2025-09-28 18:05:01.913989] [I] [thread 224127] table[stock] op5: record[106] txn[96115] rw[1] offset[36] 
+[2025-09-28 18:05:01.913991] [I] [thread 224127] table[stock] op6: record[169] txn[93132] rw[0] offset[11] 
+[2025-09-28 18:05:01.913992] [I] [thread 224127] table[stock] op7: record[169] txn[93132] rw[1] offset[12] 
+[2025-09-28 18:05:01.913996] [I] [thread 224127] table[stock] op8: record[195] txn[61077] rw[0] offset[23] 
+[2025-09-28 18:05:01.913998] [I] [thread 224127] table[stock] op9: record[195] txn[61077] rw[1] offset[24] 
+[2025-09-28 18:05:01.914000] [I] [thread 224127] table[stock] op10: record[395] txn[32715] rw[0] offset[27] 
+[2025-09-28 18:05:01.914001] [I] [thread 224127] table[stock] op11: record[395] txn[32715] rw[1] offset[28] 
+[2025-09-28 18:05:01.914003] [I] [thread 224127] table[stock] op12: record[421] txn[99623] rw[0] offset[27] 
+[2025-09-28 18:05:01.914013] [I] [thread 224127] table[stock] op13: record[421] txn[99623] rw[1] offset[28] 
+[2025-09-28 18:05:01.914015] [I] [thread 224127] table[stock] op14: record[486] txn[80222] rw[0] offset[35] 
+[2025-09-28 18:05:01.914016] [I] [thread 224127] table[stock] op15: record[486] txn[80222] rw[1] offset[36] 
+[2025-09-28 18:05:01.914018] [I] [thread 224127] table[stock] op16: record[587] txn[50918] rw[0] offset[15] 
+[2025-09-28 18:05:01.914020] [I] [thread 224127] table[stock] op17: record[587] txn[50918] rw[1] offset[16] 
+[2025-09-28 18:05:01.914022] [I] [thread 224127] table[stock] op18: record[681] txn[37410] rw[0] offset[15] 
+[2025-09-28 18:05:01.914023] [I] [thread 224127] table[stock] op19: record[681] txn[37410] rw[1] offset[16] 
+[2025-09-28 18:05:01.914025] [I] [thread 224127] table[stock] op20: record[708] txn[5950] rw[0] offset[23] 
+[2025-09-28 18:05:01.914029] [I] [thread 224127] table[stock] op21: record[708] txn[5950] rw[1] offset[24] 
+[2025-09-28 18:05:01.914031] [I] [thread 224127] table[stock] op22: record[709] txn[35485] rw[0] offset[35] 
+[2025-09-28 18:05:01.914032] [I] [thread 224127] table[stock] op23: record[709] txn[35485] rw[1] offset[36] 
+[2025-09-28 18:05:01.914034] [I] [thread 224127] table[stock] op24: record[723] txn[32389] rw[0] offset[15] 
+[2025-09-28 18:05:01.914035] [I] [thread 224127] table[stock] op25: record[723] txn[32389] rw[1] offset[16] 
+[2025-09-28 18:05:01.914037] [I] [thread 224127] table[stock] op26: record[739] txn[6590] rw[0] offset[11] 
+[2025-09-28 18:05:01.914039] [I] [thread 224127] table[stock] op27: record[739] txn[6590] rw[1] offset[12] 
+[2025-09-28 18:05:01.914040] [I] [thread 224127] table[stock] op28: record[746] txn[94584] rw[0] offset[51] 
+[2025-09-28 18:05:01.914042] [I] [thread 224127] table[stock] op29: record[746] txn[94584] rw[1] offset[52] 
+[2025-09-28 18:05:01.914051] [I] [thread 224127] table[stock] op30: record[747] txn[19628] rw[0] offset[27] 
+[2025-09-28 18:05:01.914053] [I] [thread 224127] table[stock] op31: record[747] txn[19628] rw[1] offset[28] 
+[2025-09-28 18:05:01.914054] [I] [thread 224127] table[stock] op32: record[747] txn[85653] rw[0] offset[11] 
+[2025-09-28 18:05:01.914058] [I] [thread 224127] table[stock] op33: record[747] txn[85653] rw[1] offset[12] 
+[2025-09-28 18:05:01.914060] [I] [thread 224127] table[stock] op34: record[763] txn[30746] rw[0] offset[23] 
+[2025-09-28 18:05:01.914061] [I] [thread 224127] table[stock] op35: record[763] txn[30746] rw[1] offset[24] 
+[2025-09-28 18:05:01.914063] [I] [thread 224127] table[stock] op36: record[939] txn[11257] rw[0] offset[35] 
+[2025-09-28 18:05:01.914065] [I] [thread 224127] table[stock] op37: record[939] txn[11257] rw[1] offset[36] 
+[2025-09-28 18:05:01.914074] [I] [thread 224127] table[stock] op38: record[963] txn[43503] rw[0] offset[15] 
+[2025-09-28 18:05:01.914076] [I] [thread 224127] table[stock] op39: record[963] txn[43503] rw[1] offset[16] 
+[2025-09-28 18:05:01.914078] [I] [thread 224127] table[stock] op40: record[1000] txn[3286] rw[0] offset[15] 
+[2025-09-28 18:05:01.914080] [I] [thread 224127] table[stock] op41: record[1000] txn[3286] rw[1] offset[16] 
+[2025-09-28 18:05:01.914082] [I] [thread 224127] table[stock] op42: record[1081] txn[47636] rw[0] offset[31] 
+[2025-09-28 18:05:01.914083] [I] [thread 224127] table[stock] op43: record[1081] txn[47636] rw[1] offset[32] 
+[2025-09-28 18:05:01.914085] [I] [thread 224127] table[stock] op44: record[1089] txn[97346] rw[0] offset[23] 
+[2025-09-28 18:05:01.914087] [I] [thread 224127] table[stock] op45: record[1089] txn[97346] rw[1] offset[24] 
+[2025-09-28 18:05:01.914089] [I] [thread 224127] table[stock] op46: record[1191] txn[80012] rw[0] offset[15] 
+[2025-09-28 18:05:01.914091] [I] [thread 224127] table[stock] op47: record[1191] txn[80012] rw[1] offset[16] 
+[2025-09-28 18:05:01.914092] [I] [thread 224127] table[stock] op48: record[1222] txn[15367] rw[0] offset[11] 
+[2025-09-28 18:05:01.914094] [I] [thread 224127] table[stock] op49: record[1222] txn[15367] rw[1] offset[12] 
+[2025-09-28 18:05:01.914096] [I] [thread 224127] table[stock] op50: record[1226] txn[84284] rw[0] offset[15] 
+[2025-09-28 18:05:01.914097] [I] [thread 224127] table[stock] op51: record[1226] txn[84284] rw[1] offset[16] 
+[2025-09-28 18:05:01.914101] [I] [thread 224127] table[stock] op52: record[1241] txn[74157] rw[0] offset[23] 
+[2025-09-28 18:05:01.914103] [I] [thread 224127] table[stock] op53: record[1241] txn[74157] rw[1] offset[24] 
+[2025-09-28 18:05:01.914105] [I] [thread 224127] table[stock] op54: record[1246] txn[59621] rw[0] offset[23] 
+[2025-09-28 18:05:01.914106] [I] [thread 224127] table[stock] op55: record[1246] txn[59621] rw[1] offset[24] 
+[2025-09-28 18:05:01.914108] [I] [thread 224127] table[stock] op56: record[1253] txn[23288] rw[0] offset[43] 
+[2025-09-28 18:05:01.914117] [I] [thread 224127] table[stock] op57: record[1253] txn[23288] rw[1] offset[44] 
+[2025-09-28 18:05:01.914119] [I] [thread 224127] table[stock] op58: record[1256] txn[27628] rw[0] offset[51] 
+[2025-09-28 18:05:01.914121] [I] [thread 224127] table[stock] op59: record[1256] txn[27628] rw[1] offset[52] 
+[2025-09-28 18:05:01.914125] [I] [thread 224127] table[stock] op60: record[1258] txn[17756] rw[0] offset[19] 
+[2025-09-28 18:05:01.914127] [I] [thread 224127] table[stock] op61: record[1258] txn[17756] rw[1] offset[20] 
+[2025-09-28 18:05:01.914128] [I] [thread 224127] table[stock] op62: record[1258] txn[66091] rw[0] offset[55] 
+[2025-09-28 18:05:01.914130] [I] [thread 224127] table[stock] op63: record[1258] txn[66091] rw[1] offset[56] 
+[2025-09-28 18:05:01.914132] [I] [thread 224127] table[stock] op64: record[1259] txn[76158] rw[0] offset[15] 
+[2025-09-28 18:05:01.914134] [I] [thread 224127] table[stock] op65: record[1259] txn[76158] rw[1] offset[16] 
+[2025-09-28 18:05:01.914136] [I] [thread 224127] table[stock] op66: record[1259] txn[94584] rw[0] offset[15] 
+[2025-09-28 18:05:01.914138] [I] [thread 224127] table[stock] op67: record[1259] txn[94584] rw[1] offset[16] 
+[2025-09-28 18:05:01.914139] [I] [thread 224127] table[stock] op68: record[1291] txn[93111] rw[0] offset[11] 
+[2025-09-28 18:05:01.914141] [I] [thread 224127] table[stock] op69: record[1291] txn[93111] rw[1] offset[12] 
+[2025-09-28 18:05:01.914143] [I] [thread 224127] table[stock] op70: record[1321] txn[51445] rw[0] offset[23] 
+[2025-09-28 18:05:01.914145] [I] [thread 224127] table[stock] op71: record[1321] txn[51445] rw[1] offset[24] 
+[2025-09-28 18:05:01.914147] [I] [thread 224127] table[stock] op72: record[1323] txn[51128] rw[0] offset[43] 
+[2025-09-28 18:05:01.914149] [I] [thread 224127] table[stock] op73: record[1323] txn[51128] rw[1] offset[44] 
+[2025-09-28 18:05:01.914150] [I] [thread 224127] table[stock] op74: record[1418] txn[24908] rw[0] offset[11] 
+[2025-09-28 18:05:01.914152] [I] [thread 224127] table[stock] op75: record[1418] txn[24908] rw[1] offset[12] 
+[2025-09-28 18:05:01.914156] [I] [thread 224127] table[stock] op76: record[1418] txn[31694] rw[0] offset[15] 
+[2025-09-28 18:05:01.914158] [I] [thread 224127] table[stock] op77: record[1418] txn[31694] rw[1] offset[16] 
+[2025-09-28 18:05:01.914159] [I] [thread 224127] table[stock] op78: record[1431] txn[18727] rw[0] offset[43] 
+[2025-09-28 18:05:01.914161] [I] [thread 224127] table[stock] op79: record[1431] txn[18727] rw[1] offset[44] 
+[2025-09-28 18:05:01.914162] [I] [thread 224127] table[stock] op80: record[1463] txn[87160] rw[0] offset[55] 
+[2025-09-28 18:05:01.914164] [I] [thread 224127] table[stock] op81: record[1463] txn[87160] rw[1] offset[56] 
+[2025-09-28 18:05:01.914167] [I] [thread 224127] table[stock] op82: record[1471] txn[14268] rw[0] offset[23] 
+[2025-09-28 18:05:01.914168] [I] [thread 224127] table[stock] op83: record[1471] txn[14268] rw[1] offset[24] 
+[2025-09-28 18:05:01.914170] [I] [thread 224127] table[stock] op84: record[1498] txn[15480] rw[0] offset[31] 
+[2025-09-28 18:05:01.914171] [I] [thread 224127] table[stock] op85: record[1498] txn[15480] rw[1] offset[32] 
+[2025-09-28 18:05:01.914173] [I] [thread 224127] table[stock] op86: record[1499] txn[82875] rw[0] offset[43] 
+[2025-09-28 18:05:01.914177] [I] [thread 224127] table[stock] op87: record[1499] txn[82875] rw[1] offset[44] 
+[2025-09-28 18:05:01.914179] [I] [thread 224127] table[stock] op88: record[1501] txn[32179] rw[0] offset[7] 
+[2025-09-28 18:05:01.914180] [I] [thread 224127] table[stock] op89: record[1501] txn[32179] rw[1] offset[8] 
+[2025-09-28 18:05:01.914182] [I] [thread 224127] table[stock] op90: record[1511] txn[65152] rw[0] offset[27] 
+[2025-09-28 18:05:01.914184] [I] [thread 224127] table[stock] op91: record[1511] txn[65152] rw[1] offset[28] 
+[2025-09-28 18:05:01.914185] [I] [thread 224127] table[stock] op92: record[1513] txn[45644] rw[0] offset[15] 
+[2025-09-28 18:05:01.914188] [I] [thread 224127] table[stock] op93: record[1513] txn[45644] rw[1] offset[16] 
+[2025-09-28 18:05:01.914189] [I] [thread 224127] table[stock] op94: record[1514] txn[5861] rw[0] offset[7] 
+[2025-09-28 18:05:01.914191] [I] [thread 224127] table[stock] op95: record[1514] txn[5861] rw[1] offset[8] 
+[2025-09-28 18:05:01.914193] [I] [thread 224127] table[stock] op96: record[1563] txn[43110] rw[0] offset[11] 
+[2025-09-28 18:05:01.914194] [I] [thread 224127] table[stock] op97: record[1563] txn[43110] rw[1] offset[12] 
+[2025-09-28 18:05:01.914204] [I] [thread 224127] table[stock] op98: record[1577] txn[67675] rw[0] offset[15] 
+[2025-09-28 18:05:01.914206] [I] [thread 224127] table[stock] op99: record[1577] txn[67675] rw[1] offset[16] 
+[2025-09-28 18:05:01.914332] [I] [thread 224127] Epoch 1 initialization time: 3104 us
+[2025-09-28 18:05:01.914334] [I] [thread 224127] Epoch 1 exec_transfer time: 0 us

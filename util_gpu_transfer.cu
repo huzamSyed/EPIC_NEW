@@ -25,7 +25,9 @@ void destroyGpuStream(std::any &stream)
 void transferCpuToGpu(void *dst, const void *src, size_t size, std::any &stream)
 {
     auto s = std::any_cast<cudaStream_t>(stream);
-    gpu_err_check(cudaMemcpyAsync(dst, src, size, cudaMemcpyHostToDevice, s));
+    gpu_err_check(cudaMemcpy(dst, src, size, cudaMemcpyHostToDevice));
+    cudaDeviceSynchronize() ; 
+    printf(" transferred these my %d \n",size);
 }
 
 void transferCpuToGpu(void *dst, const void *src, size_t size)

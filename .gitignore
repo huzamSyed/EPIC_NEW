@@ -34,3 +34,4 @@
 # CLion Temporary Files
 .idea/*
 cmake-*/*
+build/

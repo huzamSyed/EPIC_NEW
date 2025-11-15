@@ -22,7 +22,7 @@
 #include <benchmarks/tpcc_txn_gen.h>
 #include <benchmarks/tpcc_gpu_index.h>
 #include <benchmarks/tpcc_cpu_executor.h>
-
+#include<cuda_runtime.h>
 namespace epic::tpcc {
 TpccTxnMix::TpccTxnMix(
     uint32_t new_order, uint32_t payment, uint32_t order_status, uint32_t delivery, uint32_t stock_level)
@@ -363,8 +363,7 @@ void TpccDb::runBenchmark()
             uint32_t index_epoch_id = epoch_id - 1;
             input_index_bridge.Link(txn_array[index_epoch_id], index_input);
             input_index_bridge.StartTransfer();
-            input_index_bridge.FinishTransfer();
-
+            cudaDeviceSynchronize() ; 
             packed_txn_array_builder.buildPackedTxnArrayGpu(index_input, index_output);
             packed_txn_array_builder.buildPackedTxnArrayGpu(index_input, initialization_output);
 

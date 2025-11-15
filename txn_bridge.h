@@ -13,7 +13,7 @@
 #include "txn.h"
 #include "util_device_type.h"
 #include "util_gpu_transfer.h"
-
+#include<cuda_runtime.h> 
 namespace epic {
 
 struct TxnBridgeStorage
@@ -200,7 +200,10 @@ public:
             packed_size = *src_size_ptr;
             transferCpuToGpu(dest_ptr, src_ptr, packed_size, copy_stream);
             transferCpuToGpu(dest_index_ptr, src_index_ptr, num_txns * sizeof(uint32_t), copy_stream);
+            cudaDeviceSynchronize() ; 
+            printf(" transferrred this many %d bytes \n",packed_size) ; 
             *dest_size_ptr = packed_size;
+            logger.Info("Transferred {} bytes from GPU to CPU", packed_size);
         }
 #endif
         else
